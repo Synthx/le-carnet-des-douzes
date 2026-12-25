@@ -1,0 +1,5 @@
+dist
+package-lock.json
+
+# Reference material, kept as provided
+docs

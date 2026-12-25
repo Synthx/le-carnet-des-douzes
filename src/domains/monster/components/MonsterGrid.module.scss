@@ -1,0 +1,25 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(204px, 1fr));
+    gap: var(--space-m);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.item {
+    /* Stretches the card to the row height. */
+    display: grid;
+}
+
+/* Stays visible wherever the page is scrolled. */
+.saveError {
+    position: sticky;
+    bottom: var(--space-m);
+    width: fit-content;
+    margin: var(--space-m) auto 0;
+    padding: var(--space-s) var(--space-l);
+    border: 1px solid var(--color-fg-brand);
+    border-radius: var(--radius-m);
+    background: var(--color-bg-alternate);
+}
