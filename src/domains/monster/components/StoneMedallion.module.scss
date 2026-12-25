@@ -1,0 +1,59 @@
+.medallion {
+    --stone-light: #5a5a54;
+    --stone-mid: #43433e;
+    --stone-dark: #33332f;
+    --medallion-disc: #141413;
+    --medallion-ring: #45453f;
+
+    display: block;
+
+    &[data-stone] {
+        --medallion-disc: #2a2416;
+        --medallion-ring: #8a6a2c;
+    }
+
+    &[data-stone='small'] {
+        --stone-light: #c9e8b4;
+        --stone-mid: #83b56a;
+        --stone-dark: #4f7a3c;
+    }
+
+    &[data-stone='medium'] {
+        --stone-light: #ffd7a6;
+        --stone-mid: #de9750;
+        --stone-dark: #9a5c22;
+    }
+
+    &[data-stone='large'] {
+        --stone-light: #e3cbfa;
+        --stone-mid: #a883d6;
+        --stone-dark: #6c4a9a;
+    }
+
+    &[data-stone='huge'] {
+        --stone-light: #c2eefb;
+        --stone-mid: #6bbad4;
+        --stone-dark: #33788f;
+    }
+}
+
+.disc {
+    fill: var(--medallion-disc);
+    stroke: var(--medallion-ring);
+}
+
+.ring {
+    stroke: var(--medallion-ring);
+}
+
+.light {
+    fill: var(--stone-light);
+}
+
+.mid {
+    fill: var(--stone-mid);
+}
+
+.dark {
+    fill: var(--stone-dark);
+}

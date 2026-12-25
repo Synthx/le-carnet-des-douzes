@@ -1,0 +1,32 @@
+.container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    .counter {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+
+        .label {
+            font-size: 11px;
+            font-weight: var(--font-weight-semibold);
+            text-transform: uppercase;
+            color: var(--color-fg-subtle);
+            white-space: nowrap;
+        }
+
+        .value {
+            font-size: 14px;
+            color: var(--color-fg-neutral);
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+
+            span {
+                color: var(--color-fg-brand);
+                font-weight: var(--font-weight-bold);
+            }
+        }
+    }
+}

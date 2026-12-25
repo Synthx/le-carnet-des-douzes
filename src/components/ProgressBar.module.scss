@@ -1,0 +1,51 @@
+.container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    .bar {
+        display: block;
+        height: 16px;
+        position: relative;
+        border-radius: var(--radius-xl);
+        background-color: var(--color-bg-alternate);
+        overflow: hidden;
+        flex: 1;
+
+        &::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.01));
+        }
+
+        .barFill {
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background:
+                linear-gradient(90deg, #d4e8a0, #b7dc69),
+                repeating-linear-gradient(
+                    -45deg,
+                    rgba(255, 255, 255, 0.46) 0,
+                    rgba(255, 255, 255, 0.16) 8px,
+                    rgba(255, 255, 255, 0.05) 8px,
+                    rgba(255, 255, 255, 0.05) 16px
+                );
+            background-blend-mode: soft-light, normal;
+        }
+    }
+
+    .progress {
+        flex-shrink: 0;
+        background-color: var(--color-bg-alternate);
+        color: var(--color-fg-brand);
+        white-space: nowrap;
+        border-radius: var(--radius-xl);
+        padding: 6px 12px;
+        font-size: 14px;
+        font-weight: var(--font-weight-bold);
+    }
+}

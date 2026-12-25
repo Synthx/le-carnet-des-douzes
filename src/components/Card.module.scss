@@ -1,0 +1,42 @@
+.card {
+    appearance: none;
+    position: relative;
+    width: 100%;
+    padding: 8px 16px;
+    border: none;
+    border-radius: var(--radius-l);
+    background-color: var(--color-bg-alternate);
+    transition: background-color 0.16s ease;
+    color: var(--color-fg-neutral);
+
+    &::before,
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+        background-repeat: no-repeat;
+        opacity: var(--cq-o, 0.4);
+    }
+
+    &::before {
+        background-image: url(/images/backgrounds/top-right-corner.webp);
+        background-position: top right;
+        background-size: 36px 36px;
+    }
+
+    &::after {
+        background-image: url(/images/backgrounds/bottom-left-corner.webp);
+        background-position: bottom left;
+        background-size: 36px 36px;
+    }
+
+    &:hover {
+        background-color: var(--color-bg-hover);
+    }
+
+    &[data-active='true'] {
+        background-color: var(--color-bg-brand);
+    }
+}

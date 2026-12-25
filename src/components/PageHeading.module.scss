@@ -1,0 +1,15 @@
+.title {
+    margin: var(--space-3xl) 0 var(--space-xs);
+    text-align: center;
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    line-height: 1.1;
+    color: var(--color-fg-brand);
+}
+
+.subtitle {
+    margin: 0 0 var(--space-2xl);
+    text-align: center;
+    font-size: var(--font-size-l);
+    color: var(--color-fg-neutral);
+}

@@ -1,0 +1,3442 @@
+[
+    {
+        "id": "aboudbra-le-porteur",
+        "type": "archmonster",
+        "name": "Aboudbra le Porteur",
+        "step": 26,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["village-des-dopeuls", "mine-des-dopeuls"]
+    },
+    {
+        "id": "abrakadnuzar",
+        "type": "archmonster",
+        "name": "Abrakadnuzar",
+        "step": 25,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["oree-de-la-foret-des-abraknydes"]
+    },
+    {
+        "id": "abrakanette-l-encapsule",
+        "type": "archmonster",
+        "name": "Abrakanette l'Encapsulé",
+        "step": 31,
+        "minLevel": 78,
+        "maxLevel": 90,
+        "soulStone": "medium",
+        "zoneIds": ["foret-sombre"]
+    },
+    {
+        "id": "abrakildas-le-venerable",
+        "type": "archmonster",
+        "name": "Abrakildas le Vénérable",
+        "step": 27,
+        "minLevel": 74,
+        "maxLevel": 86,
+        "soulStone": "medium",
+        "zoneIds": ["foret-sombre"]
+    },
+    {
+        "id": "abrakine-le-sombre",
+        "type": "archmonster",
+        "name": "Abrakine le Sombre",
+        "step": 32,
+        "minLevel": 131,
+        "maxLevel": 143,
+        "soulStone": "large",
+        "zoneIds": ["jungle-obscure"]
+    },
+    {
+        "id": "abraklette-le-fondant",
+        "type": "archmonster",
+        "name": "Abraklette le Fondant",
+        "step": 31,
+        "minLevel": 82,
+        "maxLevel": 90,
+        "soulStone": "medium",
+        "zoneIds": ["foret-sombre"]
+    },
+    {
+        "id": "abraknyde-ancestral",
+        "type": "boss",
+        "name": "Abraknyde Ancestral",
+        "step": 18,
+        "minLevel": 90,
+        "maxLevel": 90,
+        "soulStone": "medium",
+        "zoneIds": ["domaine-ancestral"]
+    },
+    {
+        "id": "abrakroc-l-edente",
+        "type": "archmonster",
+        "name": "Abrakroc l'édenté",
+        "step": 24,
+        "minLevel": 38,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["oree-de-la-foret-des-abraknydes"]
+    },
+    {
+        "id": "abrinos-le-clair",
+        "type": "archmonster",
+        "name": "Abrinos le Clair",
+        "step": 33,
+        "minLevel": 152,
+        "maxLevel": 160,
+        "soulStone": "huge",
+        "zoneIds": ["tronc-de-l-arbre-hakam"]
+    },
+    {
+        "id": "akaka-le-souille",
+        "type": "archmonster",
+        "name": "Akaka le Souillé",
+        "step": 28,
+        "minLevel": 122,
+        "maxLevel": 130,
+        "soulStone": "large",
+        "zoneIds": ["akwadala"]
+    },
+    {
+        "id": "alhoui-le-repondeur",
+        "type": "archmonster",
+        "name": "Alhoui le Répondeur",
+        "step": 30,
+        "minLevel": 152,
+        "maxLevel": 160,
+        "soulStone": "huge",
+        "zoneIds": ["dents-de-pierre", "village-des-kanigs"]
+    },
+    {
+        "id": "ameur-la-laide",
+        "type": "archmonster",
+        "name": "Ameur la Laide",
+        "step": 26,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["village-des-dopeuls", "baie-de-cania"]
+    },
+    {
+        "id": "arabord-la-cruche",
+        "type": "archmonster",
+        "name": "Arabord la Cruche",
+        "step": 26,
+        "minLevel": 40,
+        "maxLevel": 48,
+        "soulStone": "small",
+        "zoneIds": ["oree-de-la-foret-des-abraknydes"]
+    },
+    {
+        "id": "arachitik-la-souffreteuse",
+        "type": "archmonster",
+        "name": "Arachitik la Souffreteuse",
+        "step": 20,
+        "minLevel": 11,
+        "maxLevel": 15,
+        "soulStone": "small",
+        "zoneIds": ["souterrains-d-astrub"]
+    },
+    {
+        "id": "araknay-la-galopante",
+        "type": "archmonster",
+        "name": "Araknay la Galopante",
+        "step": 20,
+        "minLevel": 22,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["egouts-d-astrub"]
+    },
+    {
+        "id": "arakule-la-revancharde",
+        "type": "archmonster",
+        "name": "Arakule la Revancharde",
+        "step": 20,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["riviere-kawaii", "milifutaie", "campagne-d-amakna"]
+    },
+    {
+        "id": "bakaglace-le-congele",
+        "type": "archmonster",
+        "name": "Bakaglace le Congelé",
+        "step": 34,
+        "minLevel": 162,
+        "maxLevel": 170,
+        "soulStone": "huge",
+        "zoneIds": ["mont-des-tombeaux"]
+    },
+    {
+        "id": "bambouske-le-camoufle",
+        "type": "archmonster",
+        "name": "Bambouské le Camouflé",
+        "step": 23,
+        "minLevel": 102,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["plantala"]
+    },
+    {
+        "id": "bandapar-l-exclu",
+        "type": "archmonster",
+        "name": "Bandapar l'Exclu",
+        "step": 21,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["passage-vers-brakmar"]
+    },
+    {
+        "id": "bandson-le-tonitruant",
+        "type": "archmonster",
+        "name": "Bandson le Tonitruant",
+        "step": 21,
+        "minLevel": 37,
+        "maxLevel": 49,
+        "soulStone": "small",
+        "zoneIds": ["territoire-des-bandits"]
+    },
+    {
+        "id": "barchwork-le-multicolore",
+        "type": "archmonster",
+        "name": "Barchwork le Multicolore",
+        "step": 23,
+        "minLevel": 37,
+        "maxLevel": 49,
+        "soulStone": "small",
+        "zoneIds": ["campement-des-bworks", "village-des-bworks", "montagne-basse-des-craqueleurs"]
+    },
+    {
+        "id": "barebourd-le-comte",
+        "type": "archmonster",
+        "name": "Barebourd le Comte",
+        "step": 29,
+        "minLevel": 58,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["arche-d-otomai"]
+    },
+    {
+        "id": "bebetto-l-intellectuel",
+        "type": "archmonster",
+        "name": "Bebetto l'Intellectuel",
+        "step": 28,
+        "minLevel": 122,
+        "maxLevel": 130,
+        "soulStone": "large",
+        "zoneIds": ["akwadala"]
+    },
+    {
+        "id": "bi-le-partageur",
+        "type": "archmonster",
+        "name": "Bi le Partageur",
+        "step": 22,
+        "minLevel": 24,
+        "maxLevel": 28,
+        "soulStone": "small",
+        "zoneIds": ["lac-de-cania"]
+    },
+    {
+        "id": "bigbadaboum-l-elementaire",
+        "type": "archmonster",
+        "name": "Bigbadaboum l'Élémentaire",
+        "step": 33,
+        "minLevel": 132,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["feudala"]
+    },
+    {
+        "id": "bilvoeze-le-bonimenteur",
+        "type": "archmonster",
+        "name": "Bilvoezé le Bonimenteur",
+        "step": 22,
+        "minLevel": 24,
+        "maxLevel": 28,
+        "soulStone": "small",
+        "zoneIds": ["lac-de-cania"]
+    },
+    {
+        "id": "bistou-le-queteur",
+        "type": "archmonster",
+        "name": "Bistou le Quêteur",
+        "step": 22,
+        "minLevel": 24,
+        "maxLevel": 28,
+        "soulStone": "small",
+        "zoneIds": ["lac-de-cania"]
+    },
+    {
+        "id": "bistou-le-rieur",
+        "type": "archmonster",
+        "name": "Bistou le Rieur",
+        "step": 22,
+        "minLevel": 24,
+        "maxLevel": 28,
+        "soulStone": "small",
+        "zoneIds": ["lac-de-cania"]
+    },
+    {
+        "id": "bitoven-le-musicien",
+        "type": "archmonster",
+        "name": "Bitoven le Musicien",
+        "step": 31,
+        "minLevel": 130,
+        "maxLevel": 142,
+        "soulStone": "large",
+        "zoneIds": ["jungle-obscure"]
+    },
+    {
+        "id": "blof-l-apathique",
+        "type": "archmonster",
+        "name": "Blof l'Apathique",
+        "step": 25,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["lac-de-cania"]
+    },
+    {
+        "id": "blop-coco-royal",
+        "type": "boss",
+        "name": "Blop Coco Royal",
+        "step": 17,
+        "minLevel": 60,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["clos-des-blops", "antre-du-blop-multicolore-royal"]
+    },
+    {
+        "id": "blop-griotte-royal",
+        "type": "boss",
+        "name": "Blop Griotte Royal",
+        "step": 17,
+        "minLevel": 60,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["clos-des-blops", "antre-du-blop-multicolore-royal"]
+    },
+    {
+        "id": "blop-indigo-royal",
+        "type": "boss",
+        "name": "Blop Indigo Royal",
+        "step": 17,
+        "minLevel": 60,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["clos-des-blops", "antre-du-blop-multicolore-royal"]
+    },
+    {
+        "id": "blop-multicolore-royal",
+        "type": "boss",
+        "name": "Blop Multicolore Royal",
+        "step": 18,
+        "minLevel": 120,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["antre-du-blop-multicolore-royal"]
+    },
+    {
+        "id": "blop-reinette-royal",
+        "type": "boss",
+        "name": "Blop Reinette Royal",
+        "step": 17,
+        "minLevel": 60,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["clos-des-blops", "antre-du-blop-multicolore-royal"]
+    },
+    {
+        "id": "bloporte-le-veule",
+        "type": "archmonster",
+        "name": "Bloporte le Veule",
+        "step": 25,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["lac-de-cania"]
+    },
+    {
+        "id": "blordur-l-infect",
+        "type": "archmonster",
+        "name": "Blordur l'Infect",
+        "step": 25,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["lac-de-cania"]
+    },
+    {
+        "id": "blorie-l-assourdissante",
+        "type": "archmonster",
+        "name": "Blorie l'Assourdissante",
+        "step": 25,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["lac-de-cania"]
+    },
+    {
+        "id": "bonpake-le-chavireur",
+        "type": "archmonster",
+        "name": "Bonpake le Chavireur",
+        "step": 30,
+        "minLevel": 122,
+        "maxLevel": 130,
+        "soulStone": "large",
+        "zoneIds": ["terrdala"]
+    },
+    {
+        "id": "boombata-le-garde",
+        "type": "archmonster",
+        "name": "Boombata le Garde",
+        "step": 25,
+        "minLevel": 82,
+        "maxLevel": 90,
+        "soulStone": "medium",
+        "zoneIds": ["chemin-du-crane"]
+    },
+    {
+        "id": "boostif-l-affame",
+        "type": "archmonster",
+        "name": "Boostif l'Affamé",
+        "step": 22,
+        "minLevel": 25,
+        "maxLevel": 29,
+        "soulStone": "small",
+        "zoneIds": ["marecages-d-amakna", "coin-des-boos", "marecages-nauseabonds", "marecages-sans-fond"]
+    },
+    {
+        "id": "boudalf-le-blanc",
+        "type": "archmonster",
+        "name": "Boudalf le Blanc",
+        "step": 20,
+        "minLevel": 22,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["coin-des-bouftous", "tainela"]
+    },
+    {
+        "id": "boudur-le-raide",
+        "type": "archmonster",
+        "name": "Boudur le Raide",
+        "step": 21,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["territoire-des-bandits", "passage-vers-brakmar"]
+    },
+    {
+        "id": "boufdegou-le-refoulant",
+        "type": "archmonster",
+        "name": "Boufdégou le Refoulant",
+        "step": 21,
+        "minLevel": 22,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["coin-des-bouftous", "tainela"]
+    },
+    {
+        "id": "bouflet-le-pueril",
+        "type": "archmonster",
+        "name": "Bouflet le Puéril",
+        "step": 22,
+        "minLevel": 22,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["coin-des-bouftous", "tainela"]
+    },
+    {
+        "id": "bouftou-royal",
+        "type": "boss",
+        "name": "Bouftou Royal",
+        "step": 17,
+        "minLevel": 30,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["cour-du-bouftou-royal"]
+    },
+    {
+        "id": "boulgourvil-le-lointain",
+        "type": "archmonster",
+        "name": "Boulgourvil le Lointain",
+        "step": 20,
+        "minLevel": 22,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["coin-des-bouftous", "tainela"]
+    },
+    {
+        "id": "bouliver-le-geant",
+        "type": "archmonster",
+        "name": "Bouliver le Géant",
+        "step": 32,
+        "minLevel": 95,
+        "maxLevel": 107,
+        "soulStone": "large",
+        "zoneIds": ["tourbiere-sans-fond", "tourbiere-nauseabonde"]
+    },
+    {
+        "id": "bourde-le-maladroit",
+        "type": "archmonster",
+        "name": "Bourde le Maladroit",
+        "step": 30,
+        "minLevel": 51,
+        "maxLevel": 59,
+        "soulStone": "medium",
+        "zoneIds": ["champs-de-cania"]
+    },
+    {
+        "id": "brouste-l-humiliant",
+        "type": "archmonster",
+        "name": "Brouste l'Humiliant",
+        "step": 31,
+        "minLevel": 127,
+        "maxLevel": 139,
+        "soulStone": "large",
+        "zoneIds": ["jungle-obscure"]
+    },
+    {
+        "id": "bulsavon-le-gonfle",
+        "type": "archmonster",
+        "name": "Bulsavon le Gonflé",
+        "step": 25,
+        "minLevel": 102,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["plantala"]
+    },
+    {
+        "id": "bworkasse-le-degoutant",
+        "type": "archmonster",
+        "name": "Bworkasse le Dégoutant",
+        "step": 24,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["campement-des-bworks", "village-des-bworks", "montagne-basse-des-craqueleurs"]
+    },
+    {
+        "id": "bworker",
+        "type": "boss",
+        "name": "Bworker",
+        "step": 19,
+        "minLevel": 180,
+        "maxLevel": 180,
+        "soulStone": "huge",
+        "zoneIds": ["grotte-du-bworker"]
+    },
+    {
+        "id": "bworkette",
+        "type": "boss",
+        "name": "Bworkette",
+        "step": 17,
+        "minLevel": 50,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["donjon-des-bworks"]
+    },
+    {
+        "id": "bwormage-le-respectueux",
+        "type": "archmonster",
+        "name": "Bwormage le Respectueux",
+        "step": 23,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["campement-des-bworks", "village-des-bworks", "montagne-basse-des-craqueleurs"]
+    },
+    {
+        "id": "caboume-l-artilleur",
+        "type": "archmonster",
+        "name": "Caboume l'Artilleur",
+        "step": 29,
+        "minLevel": 82,
+        "maxLevel": 90,
+        "soulStone": "medium",
+        "zoneIds": ["chemin-du-crane"]
+    },
+    {
+        "id": "cavordemal-le-sorcier",
+        "type": "archmonster",
+        "name": "Cavordemal le Sorcier",
+        "step": 26,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plaine-des-porkass"]
+    },
+    {
+        "id": "chafalfer-l-optimiste",
+        "type": "archmonster",
+        "name": "Chafalfer l'Optimiste",
+        "step": 24,
+        "minLevel": 25,
+        "maxLevel": 37,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere", "bois-de-litneg"]
+    },
+    {
+        "id": "chafemal-le-bagarreur",
+        "type": "archmonster",
+        "name": "Chafemal le Bagarreur",
+        "step": 25,
+        "minLevel": 32,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere", "bois-de-litneg"]
+    },
+    {
+        "id": "chaffoin-le-sournois",
+        "type": "archmonster",
+        "name": "Chaffoin le Sournois",
+        "step": 25,
+        "minLevel": 33,
+        "maxLevel": 41,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere", "bois-de-litneg"]
+    },
+    {
+        "id": "chafmarcel-le-fetard",
+        "type": "archmonster",
+        "name": "Chafmarcel le Fêtard",
+        "step": 26,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere-des-heros", "cimetiere-des-tortures", "bois-de-litneg"]
+    },
+    {
+        "id": "chafrit-le-barbare",
+        "type": "archmonster",
+        "name": "Chafrit le Barbare",
+        "step": 27,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere-des-heros", "cimetiere-des-tortures"]
+    },
+    {
+        "id": "chalan-le-commercant",
+        "type": "archmonster",
+        "name": "Chalan le Commerçant",
+        "step": 26,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere-des-heros", "cimetiere-des-tortures", "bois-de-litneg"]
+    },
+    {
+        "id": "chamchie-le-difficile",
+        "type": "archmonster",
+        "name": "Chamchie le Difficile",
+        "step": 20,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["foret-d-amakna", "riviere-kawaii", "campagne-d-amakna"]
+    },
+    {
+        "id": "chamdble-le-cultive",
+        "type": "archmonster",
+        "name": "Chamdblé le Cultivé",
+        "step": 24,
+        "minLevel": 35,
+        "maxLevel": 43,
+        "soulStone": "small",
+        "zoneIds": ["bord-de-la-foret-malefique"]
+    },
+    {
+        "id": "chamflay-le-ballonne",
+        "type": "archmonster",
+        "name": "Chamflay le Ballonné",
+        "step": 24,
+        "minLevel": 35,
+        "maxLevel": 43,
+        "soulStone": "small",
+        "zoneIds": ["bord-de-la-foret-malefique"]
+    },
+    {
+        "id": "chamilero-le-malchanceux",
+        "type": "archmonster",
+        "name": "Chamilero le Malchanceux",
+        "step": 33,
+        "minLevel": 172,
+        "maxLevel": 180,
+        "soulStone": "huge",
+        "zoneIds": ["domaine-des-fungus"]
+    },
+    {
+        "id": "chamoute-le-duveteux",
+        "type": "archmonster",
+        "name": "Chamoute le Duveteux",
+        "step": 33,
+        "minLevel": 172,
+        "maxLevel": 180,
+        "soulStone": "huge",
+        "zoneIds": ["caverne-des-fungus"]
+    },
+    {
+        "id": "champayr-le-disjoncte",
+        "type": "archmonster",
+        "name": "Champayr le Disjoncté",
+        "step": 22,
+        "minLevel": 35,
+        "maxLevel": 43,
+        "soulStone": "small",
+        "zoneIds": ["bord-de-la-foret-malefique"]
+    },
+    {
+        "id": "champayt-l-odorant",
+        "type": "archmonster",
+        "name": "Champayt l'Odorant",
+        "step": 24,
+        "minLevel": 35,
+        "maxLevel": 43,
+        "soulStone": "small",
+        "zoneIds": ["bord-de-la-foret-malefique"]
+    },
+    {
+        "id": "champme-le-mechant",
+        "type": "archmonster",
+        "name": "Champmé le Méchant",
+        "step": 33,
+        "minLevel": 172,
+        "maxLevel": 180,
+        "soulStone": "huge",
+        "zoneIds": ["caverne-des-fungus", "domaine-des-fungus"]
+    },
+    {
+        "id": "champolyon-le-polyglotte",
+        "type": "archmonster",
+        "name": "Champolyon le Polyglotte",
+        "step": 33,
+        "minLevel": 172,
+        "maxLevel": 180,
+        "soulStone": "huge",
+        "zoneIds": ["caverne-des-fungus", "domaine-des-fungus"]
+    },
+    {
+        "id": "champoul-l-illumine",
+        "type": "archmonster",
+        "name": "Champoul l'Illuminé",
+        "step": 33,
+        "minLevel": 172,
+        "maxLevel": 180,
+        "soulStone": "huge",
+        "zoneIds": ["caverne-des-fungus"]
+    },
+    {
+        "id": "chene-mou",
+        "type": "boss",
+        "name": "Chêne Mou",
+        "step": 19,
+        "minLevel": 140,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["clairiere-du-chene-mou"]
+    },
+    {
+        "id": "chevaustine-le-reconstruit",
+        "type": "archmonster",
+        "name": "Chevaustine le Reconstruit",
+        "step": 22,
+        "minLevel": 32,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["campement-des-bworks", "campement-des-gobelins", "montagne-basse-des-craqueleurs"]
+    },
+    {
+        "id": "chiendanlemin-l-illusionniste",
+        "type": "archmonster",
+        "name": "Chiendanlémin l'Illusionniste",
+        "step": 29,
+        "minLevel": 125,
+        "maxLevel": 137,
+        "soulStone": "large",
+        "zoneIds": ["jungle-obscure"]
+    },
+    {
+        "id": "chonstip-la-passagere",
+        "type": "archmonster",
+        "name": "Chonstip la Passagère",
+        "step": 22,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plaine-des-porkass"]
+    },
+    {
+        "id": "choudini",
+        "type": "boss",
+        "name": "Choudini",
+        "step": 17,
+        "minLevel": 90,
+        "maxLevel": 90,
+        "soulStone": "medium",
+        "zoneIds": ["chapiteau-des-magik-riktus"]
+    },
+    {
+        "id": "codenlgaz-le-probleme",
+        "type": "archmonster",
+        "name": "Codenlgaz le Problème",
+        "step": 26,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["village-des-dopeuls", "baie-de-cania"]
+    },
+    {
+        "id": "corailleur-magistral",
+        "type": "boss",
+        "name": "Corailleur Magistral",
+        "step": 18,
+        "minLevel": 50,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["grotte-hesque"]
+    },
+    {
+        "id": "corboyard-l-enigmatique",
+        "type": "archmonster",
+        "name": "Corboyard l'Enigmatique",
+        "step": 28,
+        "minLevel": 38,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-corail"]
+    },
+    {
+        "id": "corpat-le-vampire",
+        "type": "archmonster",
+        "name": "Corpat le Vampire",
+        "step": 23,
+        "minLevel": 102,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["penates-du-corbac", "bibliotheque-du-maitre-corbac"]
+    },
+    {
+        "id": "crachefouxtre-le-surpris",
+        "type": "archmonster",
+        "name": "Crachefouxtre le Surpris",
+        "step": 33,
+        "minLevel": 132,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["feudala"]
+    },
+    {
+        "id": "crakmitaine-le-faucheur",
+        "type": "archmonster",
+        "name": "Crakmitaine le Faucheur",
+        "step": 24,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["montagne-basse-des-craqueleurs"]
+    },
+    {
+        "id": "cramikaz-le-suicidaire",
+        "type": "archmonster",
+        "name": "Cramikaz le Suicidaire",
+        "step": 27,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["plaines-rocheuses"]
+    },
+    {
+        "id": "craquecrac-l-endurant",
+        "type": "archmonster",
+        "name": "Craquecrac l'Endurant",
+        "step": 31,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["plaines-rocheuses", "montagne-basse-des-craqueleurs"]
+    },
+    {
+        "id": "craqueleur-legendaire",
+        "type": "boss",
+        "name": "Craqueleur Légendaire",
+        "step": 18,
+        "minLevel": 70,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["pitons-rocheux-des-craqueleurs"]
+    },
+    {
+        "id": "craquetou-le-fissure",
+        "type": "archmonster",
+        "name": "Craquetou le Fissuré",
+        "step": 27,
+        "minLevel": 93,
+        "maxLevel": 105,
+        "soulStone": "large",
+        "zoneIds": ["plaines-herbeuses"]
+    },
+    {
+        "id": "craquetuss-le-piquant",
+        "type": "archmonster",
+        "name": "Craquetuss le Piquant",
+        "step": 24,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["montagne-basse-des-craqueleurs"]
+    },
+    {
+        "id": "craraboss-le-feerique",
+        "type": "archmonster",
+        "name": "Craraboss le Féérique",
+        "step": 20,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["rivage-sufokien"]
+    },
+    {
+        "id": "crathdogue-le-cruel",
+        "type": "archmonster",
+        "name": "Crathdogue le Cruel",
+        "step": 30,
+        "minLevel": 96,
+        "maxLevel": 108,
+        "soulStone": "large",
+        "zoneIds": ["plaines-herbeuses"]
+    },
+    {
+        "id": "crocabulia",
+        "type": "boss",
+        "name": "Crocabulia",
+        "step": 19,
+        "minLevel": 120,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["antre-de-crocabulia"]
+    },
+    {
+        "id": "crognan-le-barbare",
+        "type": "archmonster",
+        "name": "Crognan le Barbare",
+        "step": 23,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["desolation-de-sidimote"]
+    },
+    {
+        "id": "crok-le-beau",
+        "type": "archmonster",
+        "name": "Crok le Beau",
+        "step": 30,
+        "minLevel": 61,
+        "maxLevel": 77,
+        "soulStone": "medium",
+        "zoneIds": ["marecages-d-amakna", "marecages-nauseabonds", "marecages-sans-fond"]
+    },
+    {
+        "id": "crolnareff-l-exile",
+        "type": "archmonster",
+        "name": "Crolnareff l'Exilé",
+        "step": 25,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["marecages-d-amakna", "marecages-nauseabonds", "marecages-sans-fond"]
+    },
+    {
+        "id": "cromikay-le-neophyte",
+        "type": "archmonster",
+        "name": "Cromikay le Néophyte",
+        "step": 22,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["desolation-de-sidimote"]
+    },
+    {
+        "id": "cruskof-le-rustre",
+        "type": "archmonster",
+        "name": "Cruskof le Rustre",
+        "step": 25,
+        "minLevel": 36,
+        "maxLevel": 48,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-corail"]
+    },
+    {
+        "id": "crusmeyer-le-pervers",
+        "type": "archmonster",
+        "name": "Crusmeyer le Pervers",
+        "step": 26,
+        "minLevel": 36,
+        "maxLevel": 48,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-corail"]
+    },
+    {
+        "id": "crustensyl-le-pragmatique",
+        "type": "archmonster",
+        "name": "Crustensyl le Pragmatique",
+        "step": 25,
+        "minLevel": 36,
+        "maxLevel": 48,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-corail"]
+    },
+    {
+        "id": "crustterus-l-organique",
+        "type": "archmonster",
+        "name": "Crustterus l'Organique",
+        "step": 25,
+        "minLevel": 36,
+        "maxLevel": 48,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-corail"]
+    },
+    {
+        "id": "damadrya",
+        "type": "boss",
+        "name": "Damadrya",
+        "step": 18,
+        "minLevel": 110,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["bambusaie-de-damadrya"]
+    },
+    {
+        "id": "diskord-le-belliqueux",
+        "type": "archmonster",
+        "name": "Diskord le Belliqueux",
+        "step": 31,
+        "minLevel": 114,
+        "maxLevel": 126,
+        "soulStone": "large",
+        "zoneIds": ["village-des-zoths", "village-de-la-canopee"]
+    },
+    {
+        "id": "doktopuss-le-malefique",
+        "type": "archmonster",
+        "name": "Doktopuss le Maléfique",
+        "step": 27,
+        "minLevel": 70,
+        "maxLevel": 78,
+        "soulStone": "medium",
+        "zoneIds": ["lacs-enchantes", "foret-de-kaliptus", "canyon-sauvage", "antre-du-koulosse"]
+    },
+    {
+        "id": "don-kizoth-l-obstine",
+        "type": "archmonster",
+        "name": "Don Kizoth l'Obstiné",
+        "step": 33,
+        "minLevel": 126,
+        "maxLevel": 138,
+        "soulStone": "large",
+        "zoneIds": ["village-des-zoths", "village-de-la-canopee"]
+    },
+    {
+        "id": "dragdikal-le-decisif",
+        "type": "archmonster",
+        "name": "Dragdikal le Décisif",
+        "step": 31,
+        "minLevel": 112,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["sanctuaire-des-dragoeufs"]
+    },
+    {
+        "id": "drageaufol-la-joyeuse",
+        "type": "archmonster",
+        "name": "Drageaufol la Joyeuse",
+        "step": 32,
+        "minLevel": 92,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["village-des-dragoeufs", "souterrains-des-dragoeufs"]
+    },
+    {
+        "id": "dragioli-le-succulent",
+        "type": "archmonster",
+        "name": "Dragioli le Succulent",
+        "step": 28,
+        "minLevel": 112,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["sanctuaire-des-dragoeufs"]
+    },
+    {
+        "id": "dragkouine-la-deguisee",
+        "type": "archmonster",
+        "name": "Dragkouine la Déguisée",
+        "step": 29,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["presqu-ile-des-dragoeufs"]
+    },
+    {
+        "id": "draglida-la-disparue",
+        "type": "archmonster",
+        "name": "Draglida la Disparue",
+        "step": 24,
+        "minLevel": 55,
+        "maxLevel": 67,
+        "soulStone": "medium",
+        "zoneIds": ["territoire-des-dragodindes-sauvages"]
+    },
+    {
+        "id": "dragminster-le-magicien",
+        "type": "archmonster",
+        "name": "Dragminster le Magicien",
+        "step": 32,
+        "minLevel": 92,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["village-des-dragoeufs", "souterrains-des-dragoeufs"]
+    },
+    {
+        "id": "dragmoclaiss-le-fataliste",
+        "type": "archmonster",
+        "name": "Dragmoclaiss le Fataliste",
+        "step": 29,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["presqu-ile-des-dragoeufs"]
+    },
+    {
+        "id": "dragnostik-le-sceptique",
+        "type": "archmonster",
+        "name": "Dragnostik le Sceptique",
+        "step": 29,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["presqu-ile-des-dragoeufs"]
+    },
+    {
+        "id": "dragnoute-l-irascible",
+        "type": "archmonster",
+        "name": "Dragnoute l'Irascible",
+        "step": 25,
+        "minLevel": 60,
+        "maxLevel": 72,
+        "soulStone": "medium",
+        "zoneIds": ["territoire-des-dragodindes-sauvages"]
+    },
+    {
+        "id": "dragobert-le-monarque",
+        "type": "archmonster",
+        "name": "Dragobert le Monarque",
+        "step": 31,
+        "minLevel": 112,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["sanctuaire-des-dragoeufs"]
+    },
+    {
+        "id": "dragon-cochon",
+        "type": "boss",
+        "name": "Dragon Cochon",
+        "step": 17,
+        "minLevel": 100,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["antre-du-dragon-cochon"]
+    },
+    {
+        "id": "dragonienne-l-econome",
+        "type": "archmonster",
+        "name": "Dragonienne l'Econome",
+        "step": 30,
+        "minLevel": 112,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["sanctuaire-des-dragoeufs"]
+    },
+    {
+        "id": "dragstayr-le-fonceur",
+        "type": "archmonster",
+        "name": "Dragstayr le Fonceur",
+        "step": 29,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["presqu-ile-des-dragoeufs"]
+    },
+    {
+        "id": "dragtarus-le-bellatre",
+        "type": "archmonster",
+        "name": "Dragtarus le Bellâtre",
+        "step": 32,
+        "minLevel": 92,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["village-des-dragoeufs", "souterrains-des-dragoeufs"]
+    },
+    {
+        "id": "drakolage-le-tentateur",
+        "type": "archmonster",
+        "name": "Drakolage le Tentateur",
+        "step": 32,
+        "minLevel": 90,
+        "maxLevel": 98,
+        "soulStone": "medium",
+        "zoneIds": ["canyon-sauvage"]
+    },
+    {
+        "id": "draquetteur-le-voleur",
+        "type": "archmonster",
+        "name": "Draquetteur le Voleur",
+        "step": 32,
+        "minLevel": 92,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["village-des-dragoeufs", "souterrains-des-dragoeufs"]
+    },
+    {
+        "id": "ecorfe-la-vive",
+        "type": "archmonster",
+        "name": "Ecorfé la Vive",
+        "step": 32,
+        "minLevel": 128,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["jungle-obscure"]
+    },
+    {
+        "id": "etoilette-la-bouchee",
+        "type": "archmonster",
+        "name": "Étoilette la Bouchée",
+        "step": 22,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["rivage-sufokien"]
+    },
+    {
+        "id": "fandanleuil-le-precis",
+        "type": "archmonster",
+        "name": "Fandanleuil le Précis",
+        "step": 29,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["bordure-de-brakmar"]
+    },
+    {
+        "id": "fangshui-la-dysorthographiee",
+        "type": "archmonster",
+        "name": "Fangshui la Dysorthographiée",
+        "step": 32,
+        "minLevel": 132,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["aerdala"]
+    },
+    {
+        "id": "fanlabiz-le-veloce",
+        "type": "archmonster",
+        "name": "Fanlabiz le Véloce",
+        "step": 29,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["bordure-de-brakmar"]
+    },
+    {
+        "id": "fantoch-le-pantin",
+        "type": "archmonster",
+        "name": "Fantoch le Pantin",
+        "step": 29,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["bordure-de-brakmar"]
+    },
+    {
+        "id": "fantrask-la-reveuse",
+        "type": "archmonster",
+        "name": "Fantrask la Rêveuse",
+        "step": 29,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["bordure-de-brakmar"]
+    },
+    {
+        "id": "farlon-l-enfant",
+        "type": "archmonster",
+        "name": "Farlon l'Enfant",
+        "step": 25,
+        "minLevel": 90,
+        "maxLevel": 98,
+        "soulStone": "medium",
+        "zoneIds": ["territoire-des-porcos", "labyrinthe-du-dragon-cochon"]
+    },
+    {
+        "id": "faufoll-la-joyeuse",
+        "type": "archmonster",
+        "name": "Faufoll la Joyeuse",
+        "step": 32,
+        "minLevel": 108,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["vallee-de-la-morh-kitu"]
+    },
+    {
+        "id": "felyssion-la-gourmande",
+        "type": "archmonster",
+        "name": "Félyssion la Gourmande",
+        "step": 30,
+        "minLevel": 150,
+        "maxLevel": 158,
+        "soulStone": "huge",
+        "zoneIds": ["dents-de-pierre", "village-des-kanigs"]
+    },
+    {
+        "id": "floanna-la-blonde",
+        "type": "archmonster",
+        "name": "Floanna la Blonde",
+        "step": 32,
+        "minLevel": 129,
+        "maxLevel": 141,
+        "soulStone": "large",
+        "zoneIds": ["jungle-obscure"]
+    },
+    {
+        "id": "floriste-la-cannibale",
+        "type": "archmonster",
+        "name": "Floriste la Cannibale",
+        "step": 26,
+        "minLevel": 102,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["plantala"]
+    },
+    {
+        "id": "forboyar-l-enigmatique",
+        "type": "archmonster",
+        "name": "Forboyar l'Enigmatique",
+        "step": 26,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["territoire-des-bandits", "passage-vers-brakmar"]
+    },
+    {
+        "id": "fossamoel-le-juteux",
+        "type": "archmonster",
+        "name": "Fossamoel le Juteux",
+        "step": 31,
+        "minLevel": 101,
+        "maxLevel": 112,
+        "soulStone": "large",
+        "zoneIds": ["cimetiere-primitif"]
+    },
+    {
+        "id": "fouflay-le-retombe",
+        "type": "archmonster",
+        "name": "Fouflay le Retombé",
+        "step": 30,
+        "minLevel": 64,
+        "maxLevel": 72,
+        "soulStone": "medium",
+        "zoneIds": ["routes-rocailleuses"]
+    },
+    {
+        "id": "founoroshi",
+        "type": "boss",
+        "name": "Founoroshi",
+        "step": 19,
+        "minLevel": 140,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["fabrique-de-foux-d-artifice"]
+    },
+    {
+        "id": "fourapin-le-chaud",
+        "type": "archmonster",
+        "name": "Fourapin le Chaud",
+        "step": 23,
+        "minLevel": 92,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["jungle-interdite"]
+    },
+    {
+        "id": "garsim-le-mort",
+        "type": "archmonster",
+        "name": "Garsim le Mort",
+        "step": 24,
+        "minLevel": 32,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere-d-astrub"]
+    },
+    {
+        "id": "gastroth-la-contagieuse",
+        "type": "archmonster",
+        "name": "Gastroth la Contagieuse",
+        "step": 32,
+        "minLevel": 117,
+        "maxLevel": 129,
+        "soulStone": "large",
+        "zoneIds": ["village-des-zoths", "village-de-la-canopee"]
+    },
+    {
+        "id": "gelanal-le-huileux",
+        "type": "archmonster",
+        "name": "Gelanal le Huileux",
+        "step": 21,
+        "minLevel": 54,
+        "maxLevel": 62,
+        "soulStone": "medium",
+        "zoneIds": ["peninsule-des-gelees"]
+    },
+    {
+        "id": "gelaviv-le-glacon",
+        "type": "archmonster",
+        "name": "Gelaviv le Glaçon",
+        "step": 24,
+        "minLevel": 54,
+        "maxLevel": 62,
+        "soulStone": "medium",
+        "zoneIds": ["peninsule-des-gelees"]
+    },
+    {
+        "id": "gelee-royale-bleuet",
+        "type": "boss",
+        "name": "Gelée Royale Bleuet",
+        "step": 17,
+        "minLevel": 60,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["gelaxieme-dimension"]
+    },
+    {
+        "id": "gelee-royale-citron",
+        "type": "boss",
+        "name": "Gelée Royale Citron",
+        "step": 19,
+        "minLevel": 60,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["gelaxieme-dimension"]
+    },
+    {
+        "id": "gelee-royale-fraise",
+        "type": "boss",
+        "name": "Gelée Royale Fraise",
+        "step": 18,
+        "minLevel": 60,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["gelaxieme-dimension"]
+    },
+    {
+        "id": "gelee-royale-menthe",
+        "type": "boss",
+        "name": "Gelée Royale Menthe",
+        "step": 17,
+        "minLevel": 60,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["gelaxieme-dimension"]
+    },
+    {
+        "id": "geloliaine-l-aerien",
+        "type": "archmonster",
+        "name": "Geloliaine l'Aérien",
+        "step": 21,
+        "minLevel": 54,
+        "maxLevel": 62,
+        "soulStone": "medium",
+        "zoneIds": ["peninsule-des-gelees"]
+    },
+    {
+        "id": "germinol-l-indigent",
+        "type": "archmonster",
+        "name": "Germinol l'Indigent",
+        "step": 27,
+        "minLevel": 120,
+        "maxLevel": 128,
+        "soulStone": "large",
+        "zoneIds": ["labyrinthe-du-minotoror"]
+    },
+    {
+        "id": "ginsenk-le-stimulant",
+        "type": "archmonster",
+        "name": "Ginsenk le Stimulant",
+        "step": 26,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["village-des-dopeuls", "mine-des-dopeuls"]
+    },
+    {
+        "id": "gloubibou-le-gars",
+        "type": "archmonster",
+        "name": "Gloubibou le Gars",
+        "step": 31,
+        "minLevel": 92,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["jungle-interdite"]
+    },
+    {
+        "id": "gobstiniais-le-tetu",
+        "type": "archmonster",
+        "name": "Gobstiniais le Têtu",
+        "step": 21,
+        "minLevel": 32,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["campement-des-bworks", "campement-des-gobelins", "montagne-basse-des-craqueleurs"]
+    },
+    {
+        "id": "gourlo-le-terrible",
+        "type": "boss",
+        "name": "Gourlo le Terrible",
+        "step": 18,
+        "minLevel": 70,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["cale-de-l-arche-d-otomai"]
+    },
+    {
+        "id": "grandilok-le-clameur",
+        "type": "archmonster",
+        "name": "Grandilok le Clameur",
+        "step": 26,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["ilot-de-waldo", "ilot-de-la-couronne"]
+    },
+    {
+        "id": "grenuche-la-gentille",
+        "type": "archmonster",
+        "name": "Grenuche la Gentille",
+        "step": 27,
+        "minLevel": 102,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["plantala"]
+    },
+    {
+        "id": "guerrite-le-veilleur",
+        "type": "archmonster",
+        "name": "Guerrite le Veilleur",
+        "step": 30,
+        "minLevel": 101,
+        "maxLevel": 112,
+        "soulStone": "large",
+        "zoneIds": ["vallee-de-la-morh-kitu"]
+    },
+    {
+        "id": "guerumoth-le-collant",
+        "type": "archmonster",
+        "name": "Guerumoth le Collant",
+        "step": 32,
+        "minLevel": 120,
+        "maxLevel": 132,
+        "soulStone": "large",
+        "zoneIds": ["village-des-zoths", "village-de-la-canopee"]
+    },
+    {
+        "id": "hanshi",
+        "type": "boss",
+        "name": "Hanshi",
+        "step": 18,
+        "minLevel": 140,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["dojo-du-vent"]
+    },
+    {
+        "id": "haute-truche",
+        "type": "boss",
+        "name": "Haute Truche",
+        "step": 19,
+        "minLevel": 130,
+        "maxLevel": 130,
+        "soulStone": "large",
+        "zoneIds": ["voliere-de-la-haute-truche"]
+    },
+    {
+        "id": "hell-mina",
+        "type": "boss",
+        "name": "Hell Mina",
+        "step": 18,
+        "minLevel": 150,
+        "maxLevel": 150,
+        "soulStone": "large",
+        "zoneIds": ["tertre-du-long-sommeil"]
+    },
+    {
+        "id": "inopenope-le-negatif",
+        "type": "archmonster",
+        "name": "Inopenope le Négatif",
+        "step": 31,
+        "minLevel": 132,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["aerdala"]
+    },
+    {
+        "id": "jiankor-le-radoteur",
+        "type": "archmonster",
+        "name": "Jiankor le Radoteur",
+        "step": 33,
+        "minLevel": 152,
+        "maxLevel": 160,
+        "soulStone": "huge",
+        "zoneIds": ["cimetiere-de-grobe"]
+    },
+    {
+        "id": "kanasukr-le-mielleux",
+        "type": "archmonster",
+        "name": "Kanasukr le Mielleux",
+        "step": 30,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["routes-rocailleuses"]
+    },
+    {
+        "id": "kanibiere-l-encordee",
+        "type": "archmonster",
+        "name": "Kanibière l'Encordée",
+        "step": 30,
+        "minLevel": 151,
+        "maxLevel": 159,
+        "soulStone": "huge",
+        "zoneIds": ["dents-de-pierre", "village-des-kanigs"]
+    },
+    {
+        "id": "kannemik-le-maigre",
+        "type": "archmonster",
+        "name": "Kannémik le Maigre",
+        "step": 28,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["foret-des-masques"]
+    },
+    {
+        "id": "kannibal-le-lecteur",
+        "type": "archmonster",
+        "name": "Kannibal le Lecteur",
+        "step": 27,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["foret-des-masques"]
+    },
+    {
+        "id": "kannisterik-le-forcene",
+        "type": "archmonster",
+        "name": "Kannisterik le Forcené",
+        "step": 28,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["foret-des-masques"]
+    },
+    {
+        "id": "kaonucleair-l-instable",
+        "type": "archmonster",
+        "name": "Kaonucléair l'Instable",
+        "step": 34,
+        "minLevel": 162,
+        "maxLevel": 170,
+        "soulStone": "huge",
+        "zoneIds": ["mont-des-tombeaux"]
+    },
+    {
+        "id": "kapota-la-fraise",
+        "type": "archmonster",
+        "name": "Kapota la Fraise",
+        "step": 27,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["foret-des-masques"]
+    },
+    {
+        "id": "kaskapointhe-la-couverte",
+        "type": "archmonster",
+        "name": "Kaskapointhe la Couverte",
+        "step": 33,
+        "minLevel": 152,
+        "maxLevel": 160,
+        "soulStone": "huge",
+        "zoneIds": ["tronc-de-l-arbre-hakam", "feuillage-de-l-arbre-hakam"]
+    },
+    {
+        "id": "kido-l-atre",
+        "type": "archmonster",
+        "name": "Kido l'Âtre",
+        "step": 30,
+        "minLevel": 95,
+        "maxLevel": 107,
+        "soulStone": "large",
+        "zoneIds": ["plaines-herbeuses"]
+    },
+    {
+        "id": "kilimanj-haro-le-grimpeur",
+        "type": "archmonster",
+        "name": "Kilimanj'haro le Grimpeur",
+        "step": 30,
+        "minLevel": 98,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["plaines-herbeuses"]
+    },
+    {
+        "id": "kimbo",
+        "type": "boss",
+        "name": "Kimbo",
+        "step": 19,
+        "minLevel": 160,
+        "maxLevel": 160,
+        "soulStone": "huge",
+        "zoneIds": ["canopee-du-kimbo"]
+    },
+    {
+        "id": "kiroyal-le-sirupeux",
+        "type": "archmonster",
+        "name": "Kiroyal le Sirupeux",
+        "step": 26,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["village-des-dopeuls", "baie-de-cania"]
+    },
+    {
+        "id": "koakofrui-le-confit",
+        "type": "archmonster",
+        "name": "Koakofrui le Confit",
+        "step": 29,
+        "minLevel": 80,
+        "maxLevel": 88,
+        "soulStone": "medium",
+        "zoneIds": ["canyon-sauvage"]
+    },
+    {
+        "id": "koalaboi-le-calorifere",
+        "type": "archmonster",
+        "name": "Koalaboi le Calorifère",
+        "step": 32,
+        "minLevel": 104,
+        "maxLevel": 116,
+        "soulStone": "large",
+        "zoneIds": ["vallee-de-la-morh-kitu"]
+    },
+    {
+        "id": "koalastrof-la-naturelle",
+        "type": "archmonster",
+        "name": "Koalastrof la Naturelle",
+        "step": 27,
+        "minLevel": 60,
+        "maxLevel": 68,
+        "soulStone": "medium",
+        "zoneIds": ["lacs-enchantes", "foret-de-kaliptus"]
+    },
+    {
+        "id": "koalvissie-le-chauve",
+        "type": "archmonster",
+        "name": "Koalvissie le Chauve",
+        "step": 32,
+        "minLevel": 102,
+        "maxLevel": 114,
+        "soulStone": "large",
+        "zoneIds": ["vallee-de-la-morh-kitu"]
+    },
+    {
+        "id": "koamaembair-le-coulant",
+        "type": "archmonster",
+        "name": "Koamaembair le Coulant",
+        "step": 29,
+        "minLevel": 80,
+        "maxLevel": 88,
+        "soulStone": "medium",
+        "zoneIds": ["canyon-sauvage"]
+    },
+    {
+        "id": "koamag-oel-le-defigure",
+        "type": "archmonster",
+        "name": "Koamag'oel le Défiguré",
+        "step": 31,
+        "minLevel": 102,
+        "maxLevel": 114,
+        "soulStone": "large",
+        "zoneIds": ["cimetiere-primitif"]
+    },
+    {
+        "id": "koarmit-la-batracienne",
+        "type": "archmonster",
+        "name": "Koarmit la Batracienne",
+        "step": 29,
+        "minLevel": 80,
+        "maxLevel": 88,
+        "soulStone": "medium",
+        "zoneIds": ["canyon-sauvage"]
+    },
+    {
+        "id": "koaskette-la-chapeliere",
+        "type": "archmonster",
+        "name": "Koaskette la Chapelière",
+        "step": 29,
+        "minLevel": 80,
+        "maxLevel": 88,
+        "soulStone": "medium",
+        "zoneIds": ["canyon-sauvage"]
+    },
+    {
+        "id": "koasossyal-le-psychopathe",
+        "type": "archmonster",
+        "name": "Koasossyal le Psychopathe",
+        "step": 31,
+        "minLevel": 80,
+        "maxLevel": 88,
+        "soulStone": "medium",
+        "zoneIds": ["foret-de-kaliptus"]
+    },
+    {
+        "id": "koko-la-violente",
+        "type": "archmonster",
+        "name": "Koko la Violente",
+        "step": 27,
+        "minLevel": 122,
+        "maxLevel": 130,
+        "soulStone": "large",
+        "zoneIds": ["akwadala"]
+    },
+    {
+        "id": "koktele-le-secoue",
+        "type": "archmonster",
+        "name": "Koktèle le Secoué",
+        "step": 26,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-la-tortue", "ile-des-naufrages"]
+    },
+    {
+        "id": "kolforthe-l-indecollable",
+        "type": "archmonster",
+        "name": "Kolforthe l'Indécollable",
+        "step": 21,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["desolation-de-sidimote"]
+    },
+    {
+        "id": "koulosse",
+        "type": "boss",
+        "name": "Koulosse",
+        "step": 18,
+        "minLevel": 100,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["caverne-du-koulosse"]
+    },
+    {
+        "id": "krapahut-le-randonneur",
+        "type": "archmonster",
+        "name": "Krapahut le Randonneur",
+        "step": 24,
+        "minLevel": 110,
+        "maxLevel": 118,
+        "soulStone": "large",
+        "zoneIds": ["ile-du-minotoror"]
+    },
+    {
+        "id": "kwakamole-l-appetissant",
+        "type": "archmonster",
+        "name": "Kwakamole l'Appétissant",
+        "step": 28,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["montagne-des-craqueleurs"]
+    },
+    {
+        "id": "kwake-le-pirate",
+        "type": "archmonster",
+        "name": "Kwaké le Piraté",
+        "step": 28,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["montagne-des-craqueleurs"]
+    },
+    {
+        "id": "kwakolak-le-chocolate",
+        "type": "archmonster",
+        "name": "Kwakolak le Chocolaté",
+        "step": 28,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["montagne-des-craqueleurs"]
+    },
+    {
+        "id": "kwakwatique-le-trempe",
+        "type": "archmonster",
+        "name": "Kwakwatique le Trempé",
+        "step": 28,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["montagne-des-craqueleurs"]
+    },
+    {
+        "id": "kwoanneur-le-frimeur",
+        "type": "archmonster",
+        "name": "Kwoanneur le Frimeur",
+        "step": 21,
+        "minLevel": 32,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere"]
+    },
+    {
+        "id": "larchimaide-la-poussee",
+        "type": "archmonster",
+        "name": "Larchimaide la Poussée",
+        "step": 21,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["port-de-madrestam", "cote-d-asse", "prairies-d-astrub"]
+    },
+    {
+        "id": "larvaloeil-l-emue",
+        "type": "archmonster",
+        "name": "Larvaloeil l'Émue",
+        "step": 30,
+        "minLevel": 56,
+        "maxLevel": 64,
+        "soulStone": "medium",
+        "zoneIds": ["champs-de-cania"]
+    },
+    {
+        "id": "larvapstre-le-subjectif",
+        "type": "archmonster",
+        "name": "Larvapstrè le Subjectif",
+        "step": 21,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["port-de-madrestam", "cote-d-asse", "prairies-d-astrub"]
+    },
+    {
+        "id": "larvomatik-le-propre",
+        "type": "archmonster",
+        "name": "Larvomatik le Propre",
+        "step": 25,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["port-de-madrestam", "cote-d-asse", "prairies-d-astrub"]
+    },
+    {
+        "id": "larvonika-l-instrument",
+        "type": "archmonster",
+        "name": "Larvonika l'Instrument",
+        "step": 20,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["port-de-madrestam", "cote-d-asse", "prairies-d-astrub"]
+    },
+    {
+        "id": "let-le-rond",
+        "type": "archmonster",
+        "name": "Let le Rond",
+        "step": 26,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["village-des-dopeuls", "baie-de-cania"]
+    },
+    {
+        "id": "lichangora-l-immaculee",
+        "type": "archmonster",
+        "name": "Lichangora l'Immaculée",
+        "step": 31,
+        "minLevel": 132,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["aerdala"]
+    },
+    {
+        "id": "madgang-le-docteur",
+        "type": "archmonster",
+        "name": "Madgang le Docteur",
+        "step": 34,
+        "minLevel": 162,
+        "maxLevel": 170,
+        "soulStone": "huge",
+        "zoneIds": ["mont-des-tombeaux"]
+    },
+    {
+        "id": "maitre-amboat-le-moqueur",
+        "type": "archmonster",
+        "name": "Maître Amboat le Moqueur",
+        "step": 23,
+        "minLevel": 37,
+        "maxLevel": 49,
+        "soulStone": "small",
+        "zoneIds": ["cryptes-du-cimetiere"]
+    },
+    {
+        "id": "maitre-champeur-le-sabreur",
+        "type": "archmonster",
+        "name": "Maître Champeur le Sabreur",
+        "step": 27,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["routes-rocailleuses"]
+    },
+    {
+        "id": "maitre-corbac",
+        "type": "boss",
+        "name": "Maître Corbac",
+        "step": 18,
+        "minLevel": 110,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["salle-de-lecture-du-maitre-corbac"]
+    },
+    {
+        "id": "maitre-koantik-le-theoricien",
+        "type": "archmonster",
+        "name": "Maître Koantik le Théoricien",
+        "step": 33,
+        "minLevel": 108,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["cimetiere-primitif"]
+    },
+    {
+        "id": "mallopiee-l-epineuse",
+        "type": "archmonster",
+        "name": "Mallopiée l'Épineuse",
+        "step": 24,
+        "minLevel": 57,
+        "maxLevel": 65,
+        "soulStone": "medium",
+        "zoneIds": ["massif-de-cania"]
+    },
+    {
+        "id": "mamakomou-l-age",
+        "type": "archmonster",
+        "name": "Mamakomou l'Âge",
+        "step": 32,
+        "minLevel": 90,
+        "maxLevel": 98,
+        "soulStone": "medium",
+        "zoneIds": ["canyon-sauvage"]
+    },
+    {
+        "id": "mandalo-l-aqueuse",
+        "type": "archmonster",
+        "name": "Mandalo l'Aqueuse",
+        "step": 24,
+        "minLevel": 100,
+        "maxLevel": 108,
+        "soulStone": "large",
+        "zoneIds": ["ile-du-minotoror"]
+    },
+    {
+        "id": "meulou",
+        "type": "boss",
+        "name": "Meulou",
+        "step": 18,
+        "minLevel": 100,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["taniere-du-meulou", "montagne-basse-des-craqueleurs"]
+    },
+    {
+        "id": "meuroup-le-pretre",
+        "type": "archmonster",
+        "name": "Meuroup le Prêtre",
+        "step": 31,
+        "minLevel": 143,
+        "maxLevel": 155,
+        "soulStone": "huge",
+        "zoneIds": ["tronc-de-l-arbre-hakam"]
+    },
+    {
+        "id": "milipatte-la-griffe",
+        "type": "archmonster",
+        "name": "Milipatte la Griffe",
+        "step": 23,
+        "minLevel": 22,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["foret-d-astrub", "milifutaie"]
+    },
+    {
+        "id": "milipussien-le-geant",
+        "type": "archmonster",
+        "name": "Milipussien le Géant",
+        "step": 22,
+        "minLevel": 22,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["egouts-d-astrub"]
+    },
+    {
+        "id": "minoskour-le-sauveur",
+        "type": "archmonster",
+        "name": "Minoskour le Sauveur",
+        "step": 23,
+        "minLevel": 102,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["ile-du-minotoror"]
+    },
+    {
+        "id": "minotoror",
+        "type": "boss",
+        "name": "Minotoror",
+        "step": 17,
+        "minLevel": 120,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["centre-du-labyrinthe-du-minotoror"]
+    },
+    {
+        "id": "minotot",
+        "type": "boss",
+        "name": "Minotot",
+        "step": 19,
+        "minLevel": 160,
+        "maxLevel": 160,
+        "soulStone": "huge",
+        "zoneIds": ["centre-du-labyrinthe-du-minotoror"]
+    },
+    {
+        "id": "minsinistre-l-elu",
+        "type": "archmonster",
+        "name": "Minsinistre l'Elu",
+        "step": 23,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["territoire-des-bandits", "passage-vers-brakmar"]
+    },
+    {
+        "id": "mob-l-eponge",
+        "type": "boss",
+        "name": "Mob l'Éponge",
+        "step": 17,
+        "minLevel": 20,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["chateau-ensable"]
+    },
+    {
+        "id": "momikonos-la-bandelette",
+        "type": "archmonster",
+        "name": "Momikonos la Bandelette",
+        "step": 32,
+        "minLevel": 106,
+        "maxLevel": 118,
+        "soulStone": "large",
+        "zoneIds": ["cimetiere-primitif"]
+    },
+    {
+        "id": "moon",
+        "type": "boss",
+        "name": "Moon",
+        "step": 18,
+        "minLevel": 100,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["arbre-de-moon"]
+    },
+    {
+        "id": "mosketere-le-devoue",
+        "type": "archmonster",
+        "name": "Mosketère le Dévoué",
+        "step": 20,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["riviere-kawaii", "clairiere-de-brouce-boulgoure", "campagne-d-amakna"]
+    },
+    {
+        "id": "moumoute-la-douce",
+        "type": "archmonster",
+        "name": "Moumoute la Douce",
+        "step": 28,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["rivage-sufokien"]
+    },
+    {
+        "id": "mufguedin-le-supreme",
+        "type": "archmonster",
+        "name": "Mufguedin le Suprême",
+        "step": 30,
+        "minLevel": 94,
+        "maxLevel": 106,
+        "soulStone": "large",
+        "zoneIds": ["plaines-herbeuses"]
+    },
+    {
+        "id": "muloufok-l-hilarant",
+        "type": "archmonster",
+        "name": "Muloufok l'Hilarant",
+        "step": 30,
+        "minLevel": 92,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["hauts-des-hurlements"]
+    },
+    {
+        "id": "nakuneuye-le-borgne",
+        "type": "archmonster",
+        "name": "Nakuneuye le Borgne",
+        "step": 29,
+        "minLevel": 82,
+        "maxLevel": 90,
+        "soulStone": "medium",
+        "zoneIds": ["chemin-du-crane"]
+    },
+    {
+        "id": "nelvin-le-boulet",
+        "type": "archmonster",
+        "name": "Nelvin le Boulet",
+        "step": 26,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["village-des-dopeuls", "mine-des-dopeuls"]
+    },
+    {
+        "id": "nerdeubeu-le-flagellant",
+        "type": "archmonster",
+        "name": "Nerdeubeu le Flagellant",
+        "step": 29,
+        "minLevel": 126,
+        "maxLevel": 138,
+        "soulStone": "large",
+        "zoneIds": ["jungle-obscure"]
+    },
+    {
+        "id": "neufedur-le-flottant",
+        "type": "archmonster",
+        "name": "Neufedur le Flottant",
+        "step": 23,
+        "minLevel": 20,
+        "maxLevel": 24,
+        "soulStone": "small",
+        "zoneIds": ["cryptes-du-cimetiere"]
+    },
+    {
+        "id": "nipulnislip-l-exhibitionniste",
+        "type": "archmonster",
+        "name": "Nipulnislip l'Exhibitionniste",
+        "step": 26,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["village-des-dopeuls", "mine-des-dopeuls"]
+    },
+    {
+        "id": "nodkoku-le-trahi",
+        "type": "archmonster",
+        "name": "Nodkoku le Trahi",
+        "step": 21,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-la-tortue", "ile-des-naufrages"]
+    },
+    {
+        "id": "onabuemange-la-rassasiee",
+        "type": "archmonster",
+        "name": "Onabuémangé la Rassasiée",
+        "step": 33,
+        "minLevel": 152,
+        "maxLevel": 160,
+        "soulStone": "huge",
+        "zoneIds": ["cimetiere-de-grobe"]
+    },
+    {
+        "id": "orfelyre-le-charmeur",
+        "type": "archmonster",
+        "name": "Orfélyre le Charmeur",
+        "step": 30,
+        "minLevel": 151,
+        "maxLevel": 159,
+        "soulStone": "huge",
+        "zoneIds": ["dents-de-pierre", "village-des-kanigs"]
+    },
+    {
+        "id": "osuxion-le-vampirique",
+        "type": "archmonster",
+        "name": "Osuxion le Vampirique",
+        "step": 26,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["village-des-dopeuls", "mine-des-dopeuls"]
+    },
+    {
+        "id": "ouashouash-l-exuberant",
+        "type": "archmonster",
+        "name": "Ouashouash l'Exubérant",
+        "step": 27,
+        "minLevel": 92,
+        "maxLevel": 104,
+        "soulStone": "large",
+        "zoneIds": ["tourbiere-sans-fond", "tourbiere-nauseabonde"]
+    },
+    {
+        "id": "ouassebo-l-esthete",
+        "type": "archmonster",
+        "name": "Ouassébo l'Esthète",
+        "step": 27,
+        "minLevel": 32,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere-d-astrub"]
+    },
+    {
+        "id": "ouature-la-mobile",
+        "type": "archmonster",
+        "name": "Ouature la Mobile",
+        "step": 27,
+        "minLevel": 32,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere-d-astrub"]
+    },
+    {
+        "id": "ougah",
+        "type": "boss",
+        "name": "Ougah",
+        "step": 19,
+        "minLevel": 180,
+        "maxLevel": 180,
+        "soulStone": "huge",
+        "zoneIds": ["temple-du-grand-ougah"]
+    },
+    {
+        "id": "ougaould-le-parasite",
+        "type": "archmonster",
+        "name": "Ougaould le Parasite",
+        "step": 28,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere-des-heros", "cimetiere-des-tortures"]
+    },
+    {
+        "id": "palmbytch-la-bronzee",
+        "type": "archmonster",
+        "name": "Palmbytch la Bronzée",
+        "step": 28,
+        "minLevel": 37,
+        "maxLevel": 49,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-corail"]
+    },
+    {
+        "id": "palmiche-le-serein",
+        "type": "archmonster",
+        "name": "Palmiche le Serein",
+        "step": 27,
+        "minLevel": 37,
+        "maxLevel": 49,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-corail"]
+    },
+    {
+        "id": "palmiflette-le-convivial",
+        "type": "archmonster",
+        "name": "Palmiflette le Convivial",
+        "step": 27,
+        "minLevel": 37,
+        "maxLevel": 49,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-corail"]
+    },
+    {
+        "id": "palmito-le-menteur",
+        "type": "archmonster",
+        "name": "Palmito le Menteur",
+        "step": 27,
+        "minLevel": 37,
+        "maxLevel": 49,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-corail"]
+    },
+    {
+        "id": "pantacour-le-long",
+        "type": "archmonster",
+        "name": "Pantacour le Long",
+        "step": 30,
+        "minLevel": 150,
+        "maxLevel": 158,
+        "soulStone": "huge",
+        "zoneIds": ["dents-de-pierre", "village-des-kanigs"]
+    },
+    {
+        "id": "parapadkoui-l-emascule",
+        "type": "archmonster",
+        "name": "Parapadkouï l'Émasculé",
+        "step": 28,
+        "minLevel": 122,
+        "maxLevel": 130,
+        "soulStone": "large",
+        "zoneIds": ["terrdala"]
+    },
+    {
+        "id": "pekeutar-le-tireur",
+        "type": "archmonster",
+        "name": "Pékeutar le Tireur",
+        "step": 31,
+        "minLevel": 80,
+        "maxLevel": 88,
+        "soulStone": "medium",
+        "zoneIds": ["lacs-enchantes"]
+    },
+    {
+        "id": "petarfoutu-le-mouille",
+        "type": "archmonster",
+        "name": "Pétarfoutu le Mouillé",
+        "step": 32,
+        "minLevel": 132,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["feudala"]
+    },
+    {
+        "id": "pichakote-le-degoutant",
+        "type": "archmonster",
+        "name": "Pichakoté le Dégoutant",
+        "step": 23,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["calanques-d-astrub"]
+    },
+    {
+        "id": "pichdourse-le-puissant",
+        "type": "archmonster",
+        "name": "Pichdourse le Puissant",
+        "step": 23,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["calanques-d-astrub"]
+    },
+    {
+        "id": "pichduitre-le-totem",
+        "type": "archmonster",
+        "name": "Pichduitre le Totem",
+        "step": 23,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["calanques-d-astrub"]
+    },
+    {
+        "id": "pichtoire-l-erudit",
+        "type": "archmonster",
+        "name": "Pichtoire l'Erudit",
+        "step": 23,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["calanques-d-astrub"]
+    },
+    {
+        "id": "pioufe-la-maquillee",
+        "type": "archmonster",
+        "name": "Pioufe la Maquillée",
+        "step": 20,
+        "minLevel": 11,
+        "maxLevel": 15,
+        "soulStone": "small",
+        "zoneIds": [
+            "village-d-amakna",
+            "sufokia",
+            "cite-d-astrub",
+            "faubourgs-des-artisans",
+            "havres-d-ivoire",
+            "coeur-immacule",
+            "promontoire-des-cieux",
+            "la-cuirasse",
+            "l-ancre",
+            "la-marmite",
+            "l-enclume"
+        ]
+    },
+    {
+        "id": "pioukas-la-plante",
+        "type": "archmonster",
+        "name": "Pioukas la Plante",
+        "step": 20,
+        "minLevel": 11,
+        "maxLevel": 15,
+        "soulStone": "small",
+        "zoneIds": [
+            "village-d-amakna",
+            "sufokia",
+            "cite-d-astrub",
+            "faubourgs-des-artisans",
+            "havres-d-ivoire",
+            "coeur-immacule",
+            "promontoire-des-cieux",
+            "la-cuirasse",
+            "l-ancre",
+            "la-marmite",
+            "l-enclume"
+        ]
+    },
+    {
+        "id": "pioulbrineur-le-mercenaire",
+        "type": "archmonster",
+        "name": "Pioulbrineur le Mercenaire",
+        "step": 20,
+        "minLevel": 11,
+        "maxLevel": 15,
+        "soulStone": "small",
+        "zoneIds": [
+            "village-d-amakna",
+            "sufokia",
+            "cite-d-astrub",
+            "faubourgs-des-artisans",
+            "havres-d-ivoire",
+            "coeur-immacule",
+            "promontoire-des-cieux",
+            "la-cuirasse",
+            "l-ancre",
+            "la-marmite",
+            "l-enclume"
+        ]
+    },
+    {
+        "id": "pioulette-la-coquine",
+        "type": "archmonster",
+        "name": "Pioulette la Coquine",
+        "step": 20,
+        "minLevel": 11,
+        "maxLevel": 15,
+        "soulStone": "small",
+        "zoneIds": [
+            "cite-d-astrub",
+            "faubourgs-des-artisans",
+            "havres-d-ivoire",
+            "coeur-immacule",
+            "promontoire-des-cieux",
+            "la-cuirasse",
+            "l-ancre",
+            "la-marmite",
+            "l-enclume"
+        ]
+    },
+    {
+        "id": "pioussokrim-le-deletere",
+        "type": "archmonster",
+        "name": "Pioussokrim le Délétère",
+        "step": 20,
+        "minLevel": 11,
+        "maxLevel": 15,
+        "soulStone": "small",
+        "zoneIds": [
+            "village-d-amakna",
+            "sufokia",
+            "cite-d-astrub",
+            "faubourgs-des-artisans",
+            "havres-d-ivoire",
+            "coeur-immacule",
+            "promontoire-des-cieux",
+            "la-cuirasse",
+            "l-ancre",
+            "la-marmite",
+            "l-enclume"
+        ]
+    },
+    {
+        "id": "pioustone-le-probleme",
+        "type": "archmonster",
+        "name": "Pioustone le Problème",
+        "step": 20,
+        "minLevel": 11,
+        "maxLevel": 15,
+        "soulStone": "small",
+        "zoneIds": [
+            "village-d-amakna",
+            "sufokia",
+            "cite-d-astrub",
+            "faubourgs-des-artisans",
+            "havres-d-ivoire",
+            "coeur-immacule",
+            "promontoire-des-cieux",
+            "la-cuirasse",
+            "l-ancre",
+            "la-marmite",
+            "l-enclume"
+        ]
+    },
+    {
+        "id": "piradain-le-pingre",
+        "type": "archmonster",
+        "name": "Piradain le Pingre",
+        "step": 31,
+        "minLevel": 80,
+        "maxLevel": 88,
+        "soulStone": "medium",
+        "zoneIds": ["lacs-enchantes"]
+    },
+    {
+        "id": "pissdane-l-insipide",
+        "type": "archmonster",
+        "name": "Pissdane l'Insipide",
+        "step": 20,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["rives-iridescentes", "champs-d-astrub"]
+    },
+    {
+        "id": "poolopo-la-traditionnelle",
+        "type": "archmonster",
+        "name": "Poolopo la Traditionnelle",
+        "step": 33,
+        "minLevel": 142,
+        "maxLevel": 158,
+        "soulStone": "huge",
+        "zoneIds": ["tronc-de-l-arbre-hakam", "feuillage-de-l-arbre-hakam"]
+    },
+    {
+        "id": "porfavor-le-quemandeur",
+        "type": "archmonster",
+        "name": "Porfavor le Quémandeur",
+        "step": 22,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plaine-des-porkass"]
+    },
+    {
+        "id": "porsale-le-raleur",
+        "type": "archmonster",
+        "name": "Porsalé le Râleur",
+        "step": 28,
+        "minLevel": 80,
+        "maxLevel": 92,
+        "soulStone": "medium",
+        "zoneIds": ["territoire-des-porcos", "labyrinthe-du-dragon-cochon"]
+    },
+    {
+        "id": "preskapwal-le-tendancieux",
+        "type": "archmonster",
+        "name": "Preskapwal le Tendancieux",
+        "step": 22,
+        "minLevel": 22,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["foret-d-amakna", "foret-d-astrub", "milifutaie"]
+    },
+    {
+        "id": "radoutable-le-craint",
+        "type": "archmonster",
+        "name": "Radoutable le Craint",
+        "step": 25,
+        "minLevel": 22,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["egouts-d-astrub"]
+    },
+    {
+        "id": "rakoopeur",
+        "type": "boss",
+        "name": "Rakoopeur",
+        "step": 17,
+        "minLevel": 50,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["refuge-sylvestre"]
+    },
+    {
+        "id": "ramitant-le-dilettante",
+        "type": "archmonster",
+        "name": "Ramitant le Dilettante",
+        "step": 27,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["cloaque-d-amakna"]
+    },
+    {
+        "id": "rat-blanc",
+        "type": "boss",
+        "name": "Rat Blanc",
+        "step": 17,
+        "minLevel": 110,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["repaire-de-sphincter-cell", "garde-manger-du-rat-blanc"]
+    },
+    {
+        "id": "rat-noir",
+        "type": "boss",
+        "name": "Rat Noir",
+        "step": 17,
+        "minLevel": 110,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["repaire-de-sphincter-cell", "sousouriciere-du-rat-noir"]
+    },
+    {
+        "id": "ratehaifaim-le-professeur",
+        "type": "archmonster",
+        "name": "Ratéhaifaim le Professeur",
+        "step": 29,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["cloaque-d-amakna"]
+    },
+    {
+        "id": "ratlbol-l-aigri",
+        "type": "archmonster",
+        "name": "Ratlbol l'Aigri",
+        "step": 28,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["cloaque-d-amakna"]
+    },
+    {
+        "id": "rauligo-le-sale",
+        "type": "archmonster",
+        "name": "Rauligo le Sale",
+        "step": 28,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["rivage-sufokien"]
+    },
+    {
+        "id": "reine-nyee",
+        "type": "boss",
+        "name": "Reine Nyée",
+        "step": 17,
+        "minLevel": 90,
+        "maxLevel": 90,
+        "soulStone": "medium",
+        "zoneIds": ["antre-de-la-reine-nyee"]
+    },
+    {
+        "id": "ribibi-le-cher",
+        "type": "archmonster",
+        "name": "Ribibi le Cher",
+        "step": 24,
+        "minLevel": 34,
+        "maxLevel": 42,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere", "bois-de-litneg"]
+    },
+    {
+        "id": "robiolego-l-assemble",
+        "type": "archmonster",
+        "name": "Robiolego l'Assemblé",
+        "step": 22,
+        "minLevel": 55,
+        "maxLevel": 63,
+        "soulStone": "medium",
+        "zoneIds": ["massif-de-cania"]
+    },
+    {
+        "id": "robocoop-l-echange",
+        "type": "archmonster",
+        "name": "Robocoop l'Échangé",
+        "step": 23,
+        "minLevel": 53,
+        "maxLevel": 61,
+        "soulStone": "medium",
+        "zoneIds": ["massif-de-cania"]
+    },
+    {
+        "id": "rooroku-l-imposant",
+        "type": "archmonster",
+        "name": "Rooroku l'Imposant",
+        "step": 31,
+        "minLevel": 132,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["aerdala"]
+    },
+    {
+        "id": "rostensyl-la-cuisiniere",
+        "type": "archmonster",
+        "name": "Rostensyl la Cuisinière",
+        "step": 23,
+        "minLevel": 19,
+        "maxLevel": 27,
+        "soulStone": "small",
+        "zoneIds": ["rives-iridescentes"]
+    },
+    {
+        "id": "roy-le-merlin",
+        "type": "archmonster",
+        "name": "Roy le Merlin",
+        "step": 34,
+        "minLevel": 181,
+        "maxLevel": 189,
+        "soulStone": "huge",
+        "zoneIds": ["tourbiere-sans-fond", "tourbiere-nauseabonde"]
+    },
+    {
+        "id": "roz-la-magicienne",
+        "type": "archmonster",
+        "name": "Roz la Magicienne",
+        "step": 21,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["rives-iridescentes", "champs-d-astrub"]
+    },
+    {
+        "id": "sampi-l-eternel",
+        "type": "archmonster",
+        "name": "Sampi l'Eternel",
+        "step": 27,
+        "minLevel": 40,
+        "maxLevel": 48,
+        "soulStone": "small",
+        "zoneIds": ["plaine-des-porkass"]
+    },
+    {
+        "id": "sangria-le-fruite",
+        "type": "archmonster",
+        "name": "Sangria le Fruité",
+        "step": 22,
+        "minLevel": 22,
+        "maxLevel": 30,
+        "soulStone": "small",
+        "zoneIds": ["foret-d-amakna", "foret-d-astrub", "clairiere-de-brouce-boulgoure"]
+    },
+    {
+        "id": "sarkastik-l-incompris",
+        "type": "archmonster",
+        "name": "Sarkastik l'Incompris",
+        "step": 28,
+        "minLevel": 122,
+        "maxLevel": 130,
+        "soulStone": "large",
+        "zoneIds": ["akwadala"]
+    },
+    {
+        "id": "scape-l-epee",
+        "type": "archmonster",
+        "name": "Scapé l'Epée",
+        "step": 24,
+        "minLevel": 34,
+        "maxLevel": 42,
+        "soulStone": "small",
+        "zoneIds": ["plaine-des-scarafeuilles"]
+    },
+    {
+        "id": "scarabosse-dore",
+        "type": "boss",
+        "name": "Scarabosse Doré",
+        "step": 17,
+        "minLevel": 40,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["donjon-des-scarafeuilles"]
+    },
+    {
+        "id": "scaramel-le-fondant",
+        "type": "archmonster",
+        "name": "Scaramel le Fondant",
+        "step": 24,
+        "minLevel": 34,
+        "maxLevel": 42,
+        "soulStone": "small",
+        "zoneIds": ["plaine-des-scarafeuilles"]
+    },
+    {
+        "id": "scaratyn-l-huitre",
+        "type": "archmonster",
+        "name": "Scaratyn l'Huître",
+        "step": 25,
+        "minLevel": 110,
+        "maxLevel": 118,
+        "soulStone": "large",
+        "zoneIds": ["labyrinthe-du-minotoror"]
+    },
+    {
+        "id": "scarfayss-le-balafre",
+        "type": "archmonster",
+        "name": "Scarfayss le Balafré",
+        "step": 24,
+        "minLevel": 34,
+        "maxLevel": 42,
+        "soulStone": "small",
+        "zoneIds": ["plaine-des-scarafeuilles"]
+    },
+    {
+        "id": "scarouarze-l-epopee",
+        "type": "archmonster",
+        "name": "Scarouarze l'Epopée",
+        "step": 24,
+        "minLevel": 34,
+        "maxLevel": 42,
+        "soulStone": "small",
+        "zoneIds": ["plaine-des-scarafeuilles"]
+    },
+    {
+        "id": "scorpitene-l-enflamme",
+        "type": "archmonster",
+        "name": "Scorpitène l'Enflammé",
+        "step": 25,
+        "minLevel": 62,
+        "maxLevel": 70,
+        "soulStone": "medium",
+        "zoneIds": ["desolation-de-sidimote"]
+    },
+    {
+        "id": "seripoth-l-ennemi",
+        "type": "archmonster",
+        "name": "Seripoth l'Ennemi",
+        "step": 33,
+        "minLevel": 123,
+        "maxLevel": 135,
+        "soulStone": "large",
+        "zoneIds": ["village-des-zoths", "village-de-la-canopee"]
+    },
+    {
+        "id": "serpistol-l-illustre",
+        "type": "archmonster",
+        "name": "Serpistol l'Illustre",
+        "step": 21,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["champs-de-cania"]
+    },
+    {
+        "id": "serpistule-le-purulent",
+        "type": "archmonster",
+        "name": "Serpistule le Purulent",
+        "step": 28,
+        "minLevel": 120,
+        "maxLevel": 128,
+        "soulStone": "large",
+        "zoneIds": ["ile-du-minotoror", "labyrinthe-du-minotoror"]
+    },
+    {
+        "id": "shin-larve",
+        "type": "boss",
+        "name": "Shin Larve",
+        "step": 17,
+        "minLevel": 50,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["donjon-des-larves"]
+    },
+    {
+        "id": "silf-le-rasboul-majeur",
+        "type": "boss",
+        "name": "Silf le Rasboul Majeur",
+        "step": 19,
+        "minLevel": 110,
+        "maxLevel": 110,
+        "soulStone": "large",
+        "zoneIds": ["goulet-du-rasboul"]
+    },
+    {
+        "id": "skeunk",
+        "type": "boss",
+        "name": "Skeunk",
+        "step": 18,
+        "minLevel": 120,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["repaire-de-skeunk"]
+    },
+    {
+        "id": "souristiti-l-immortalisee",
+        "type": "archmonster",
+        "name": "Souristiti l'Immortalisée",
+        "step": 30,
+        "minLevel": 54,
+        "maxLevel": 62,
+        "soulStone": "medium",
+        "zoneIds": ["champs-de-cania"]
+    },
+    {
+        "id": "sousourizoto-le-collant",
+        "type": "archmonster",
+        "name": "Sousourizoto le Collant",
+        "step": 20,
+        "minLevel": 1,
+        "maxLevel": 1,
+        "soulStone": "small",
+        "zoneIds": ["cryptes-du-cimetiere"]
+    },
+    {
+        "id": "sparoket-le-lanceur",
+        "type": "archmonster",
+        "name": "Sparoket le Lanceur",
+        "step": 29,
+        "minLevel": 57,
+        "maxLevel": 69,
+        "soulStone": "medium",
+        "zoneIds": ["arche-d-otomai"]
+    },
+    {
+        "id": "sphincter-cell",
+        "type": "boss",
+        "name": "Sphincter Cell",
+        "step": 19,
+        "minLevel": 150,
+        "maxLevel": 150,
+        "soulStone": "large",
+        "zoneIds": ["repaire-de-sphincter-cell"]
+    },
+    {
+        "id": "susbewl-l-hypocrite",
+        "type": "archmonster",
+        "name": "Susbewl l'Hypocrite",
+        "step": 26,
+        "minLevel": 35,
+        "maxLevel": 47,
+        "soulStone": "small",
+        "zoneIds": ["village-des-dopeuls", "baie-de-cania"]
+    },
+    {
+        "id": "tambouille-le-gastronome",
+        "type": "archmonster",
+        "name": "Tambouille le Gastronome",
+        "step": 33,
+        "minLevel": 152,
+        "maxLevel": 160,
+        "soulStone": "huge",
+        "zoneIds": ["cimetiere-de-grobe"]
+    },
+    {
+        "id": "tanukoui-san",
+        "type": "boss",
+        "name": "Tanukouï San",
+        "step": 18,
+        "minLevel": 130,
+        "maxLevel": 130,
+        "soulStone": "large",
+        "zoneIds": ["atelier-du-tanukoui-san"]
+    },
+    {
+        "id": "tetonee-la-plantureuse",
+        "type": "archmonster",
+        "name": "Tétonée la Plantureuse",
+        "step": 31,
+        "minLevel": 122,
+        "maxLevel": 130,
+        "soulStone": "large",
+        "zoneIds": ["terrdala"]
+    },
+    {
+        "id": "tikosto-le-mousse",
+        "type": "archmonster",
+        "name": "Tikosto le Mousse",
+        "step": 21,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-la-tortue", "ile-des-naufrages"]
+    },
+    {
+        "id": "tilolo-la-bien-moulee",
+        "type": "archmonster",
+        "name": "Tilolo la Bien Moulée",
+        "step": 29,
+        "minLevel": 122,
+        "maxLevel": 130,
+        "soulStone": "large",
+        "zoneIds": ["terrdala"]
+    },
+    {
+        "id": "tiwa-missou-le-gateux",
+        "type": "archmonster",
+        "name": "Tiwa'Missou le Gateux",
+        "step": 21,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["ile-de-la-cawotte"]
+    },
+    {
+        "id": "tiwalpe-le-devetu",
+        "type": "archmonster",
+        "name": "Tiwalpé le Dévêtu",
+        "step": 21,
+        "minLevel": 41,
+        "maxLevel": 49,
+        "soulStone": "small",
+        "zoneIds": ["ile-de-la-cawotte"]
+    },
+    {
+        "id": "tiwoflan-le-lache",
+        "type": "archmonster",
+        "name": "Tiwoflan le Lâche",
+        "step": 21,
+        "minLevel": 40,
+        "maxLevel": 48,
+        "soulStone": "small",
+        "zoneIds": ["ile-de-la-cawotte"]
+    },
+    {
+        "id": "tofu-royal",
+        "type": "boss",
+        "name": "Tofu Royal",
+        "step": 17,
+        "minLevel": 120,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["tofulailler-royal"]
+    },
+    {
+        "id": "tofuldebeu-l-explosif",
+        "type": "archmonster",
+        "name": "Tofuldebeu l'Explosif",
+        "step": 20,
+        "minLevel": 32,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["champ-des-ingalsse"]
+    },
+    {
+        "id": "tofumanchou-l-empereur",
+        "type": "archmonster",
+        "name": "Tofumanchou l'Empereur",
+        "step": 20,
+        "minLevel": 32,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["cimetiere", "cryptes-du-cimetiere"]
+    },
+    {
+        "id": "tofurapin-le-petri",
+        "type": "archmonster",
+        "name": "Tofurapin le Pétri",
+        "step": 20,
+        "minLevel": 11,
+        "maxLevel": 15,
+        "soulStone": "small",
+        "zoneIds": ["souterrains-d-astrub"]
+    },
+    {
+        "id": "tortenssia-la-fleurie",
+        "type": "archmonster",
+        "name": "Tortenssia la Fleurie",
+        "step": 22,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-la-tortue"]
+    },
+    {
+        "id": "torthur-la-lutte",
+        "type": "archmonster",
+        "name": "Torthur la Lutte",
+        "step": 22,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-la-tortue"]
+    },
+    {
+        "id": "tortilleur-le-coule",
+        "type": "archmonster",
+        "name": "Tortilleur le Coulé",
+        "step": 23,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-la-tortue"]
+    },
+    {
+        "id": "tortorak-le-cornu",
+        "type": "archmonster",
+        "name": "Tortorak le Cornu",
+        "step": 23,
+        "minLevel": 42,
+        "maxLevel": 50,
+        "soulStone": "small",
+        "zoneIds": ["plage-de-la-tortue"]
+    },
+    {
+        "id": "toufou-le-benet",
+        "type": "archmonster",
+        "name": "Toufou le Benêt",
+        "step": 30,
+        "minLevel": 97,
+        "maxLevel": 109,
+        "soulStone": "large",
+        "zoneIds": ["plaines-herbeuses"]
+    },
+    {
+        "id": "tour-le-vice",
+        "type": "archmonster",
+        "name": "Tour le Vice",
+        "step": 21,
+        "minLevel": 16,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["rives-iridescentes", "champs-d-astrub"]
+    },
+    {
+        "id": "tourbiket-le-virevoletant",
+        "type": "archmonster",
+        "name": "Tourbiket le Virevoletant",
+        "step": 32,
+        "minLevel": 101,
+        "maxLevel": 112,
+        "soulStone": "large",
+        "zoneIds": ["tourbiere-sans-fond", "tourbiere-nauseabonde"]
+    },
+    {
+        "id": "tournesol-affame",
+        "type": "boss",
+        "name": "Tournesol Affamé",
+        "step": 17,
+        "minLevel": 20,
+        "maxLevel": 20,
+        "soulStone": "small",
+        "zoneIds": ["grange-du-tournesol-affame"]
+    },
+    {
+        "id": "toutouf-le-velu",
+        "type": "archmonster",
+        "name": "Toutouf le Velu",
+        "step": 33,
+        "minLevel": 144,
+        "maxLevel": 160,
+        "soulStone": "huge",
+        "zoneIds": ["tronc-de-l-arbre-hakam", "feuillage-de-l-arbre-hakam"]
+    },
+    {
+        "id": "tromplamor-le-survivant",
+        "type": "archmonster",
+        "name": "Tromplamor le Survivant",
+        "step": 33,
+        "minLevel": 172,
+        "maxLevel": 180,
+        "soulStone": "huge",
+        "zoneIds": ["domaine-des-fungus"]
+    },
+    {
+        "id": "tronkoneuz-la-tranchante",
+        "type": "archmonster",
+        "name": "Tronkoneuz la Tranchante",
+        "step": 25,
+        "minLevel": 33,
+        "maxLevel": 45,
+        "soulStone": "small",
+        "zoneIds": ["oree-de-la-foret-des-abraknydes"]
+    },
+    {
+        "id": "tronquette-la-reduite",
+        "type": "archmonster",
+        "name": "Tronquette la Réduite",
+        "step": 34,
+        "minLevel": 132,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["feudala"]
+    },
+    {
+        "id": "trooye-l-oxyde",
+        "type": "archmonster",
+        "name": "Trooyé l'Oxydé",
+        "step": 33,
+        "minLevel": 112,
+        "maxLevel": 120,
+        "soulStone": "large",
+        "zoneIds": ["bois-de-litneg"]
+    },
+    {
+        "id": "trukul-le-lent",
+        "type": "archmonster",
+        "name": "Trukul le Lent",
+        "step": 21,
+        "minLevel": 92,
+        "maxLevel": 100,
+        "soulStone": "medium",
+        "zoneIds": ["jungle-interdite"]
+    },
+    {
+        "id": "tsucekoi-la-colporteuse",
+        "type": "archmonster",
+        "name": "Tsucékoi la Colporteuse",
+        "step": 33,
+        "minLevel": 152,
+        "maxLevel": 160,
+        "soulStone": "huge",
+        "zoneIds": ["cimetiere-de-grobe"]
+    },
+    {
+        "id": "tsumani-l-inondeur",
+        "type": "archmonster",
+        "name": "Tsumani l'Inondeur",
+        "step": 34,
+        "minLevel": 162,
+        "maxLevel": 170,
+        "soulStone": "huge",
+        "zoneIds": ["mont-des-tombeaux"]
+    },
+    {
+        "id": "tynril-ahuri",
+        "type": "boss",
+        "name": "Tynril Ahuri",
+        "step": 18,
+        "minLevel": 140,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["laboratoire-du-tynril"]
+    },
+    {
+        "id": "tynril-consterne",
+        "type": "boss",
+        "name": "Tynril Consterné",
+        "step": 18,
+        "minLevel": 140,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["laboratoire-du-tynril"]
+    },
+    {
+        "id": "tynril-deconcerte",
+        "type": "boss",
+        "name": "Tynril Déconcerté",
+        "step": 18,
+        "minLevel": 140,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["laboratoire-du-tynril"]
+    },
+    {
+        "id": "tynril-perfide",
+        "type": "boss",
+        "name": "Tynril Perfide",
+        "step": 18,
+        "minLevel": 140,
+        "maxLevel": 140,
+        "soulStone": "large",
+        "zoneIds": ["laboratoire-du-tynril"]
+    },
+    {
+        "id": "vampunor-le-glacial",
+        "type": "archmonster",
+        "name": "Vampunor le Glacial",
+        "step": 22,
+        "minLevel": 32,
+        "maxLevel": 40,
+        "soulStone": "small",
+        "zoneIds": ["cryptes-du-cimetiere"]
+    },
+    {
+        "id": "vetaurine-l-energise",
+        "type": "archmonster",
+        "name": "Vétaurine l'Énergisé",
+        "step": 28,
+        "minLevel": 66,
+        "maxLevel": 74,
+        "soulStone": "medium",
+        "zoneIds": ["routes-rocailleuses"]
+    },
+    {
+        "id": "wa-wabbit",
+        "type": "boss",
+        "name": "Wa Wabbit",
+        "step": 18,
+        "minLevel": 60,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["chateau-du-wa-wabbit"]
+    },
+    {
+        "id": "wabbitud-le-constant",
+        "type": "archmonster",
+        "name": "Wabbitud le Constant",
+        "step": 22,
+        "minLevel": 44,
+        "maxLevel": 52,
+        "soulStone": "medium",
+        "zoneIds": ["ile-de-la-cawotte", "ilot-de-la-couronne"]
+    },
+    {
+        "id": "wagnagnah-le-sanglant",
+        "type": "archmonster",
+        "name": "Wagnagnah le Sanglant",
+        "step": 23,
+        "minLevel": 46,
+        "maxLevel": 54,
+        "soulStone": "medium",
+        "zoneIds": ["ile-de-la-cawotte", "ilot-de-la-couronne"]
+    },
+    {
+        "id": "wara-l-amer",
+        "type": "archmonster",
+        "name": "Wara l'Amer",
+        "step": 32,
+        "minLevel": 106,
+        "maxLevel": 118,
+        "soulStone": "large",
+        "zoneIds": ["vallee-de-la-morh-kitu"]
+    },
+    {
+        "id": "warkolad-l-etreinte",
+        "type": "archmonster",
+        "name": "Warkolad l'Etreinte",
+        "step": 31,
+        "minLevel": 74,
+        "maxLevel": 82,
+        "soulStone": "medium",
+        "zoneIds": ["foret-de-kaliptus", "canyon-sauvage"]
+    },
+    {
+        "id": "watdogue-le-bien-nomme",
+        "type": "archmonster",
+        "name": "Watdogue le Bien Nommé",
+        "step": 24,
+        "minLevel": 48,
+        "maxLevel": 56,
+        "soulStone": "medium",
+        "zoneIds": ["ilot-des-tombeaux"]
+    },
+    {
+        "id": "wokenrol-le-danseur",
+        "type": "archmonster",
+        "name": "Wokènrôl le Danseur",
+        "step": 26,
+        "minLevel": 52,
+        "maxLevel": 60,
+        "soulStone": "medium",
+        "zoneIds": ["ilot-de-waldo", "ilot-de-la-couronne"]
+    }
+]

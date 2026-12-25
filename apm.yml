@@ -1,0 +1,16 @@
+name: dofus
+version: 1.0.0
+description: APM project for dofus
+author: Taniel Rémi
+targets:
+    - claude
+dependencies:
+    apm:
+        - git: mattpocock/skills#a4351dd7ce7ab86cc94a183efb05abaccbae2470
+          skills:
+              - implement
+              - grilling
+              - grill-me
+              - pr
+              - retro
+              - writing-for-agents

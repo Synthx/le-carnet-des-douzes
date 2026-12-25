@@ -1,0 +1,6 @@
+[
+    { "id": "small", "name": "Petite", "maxLevel": 50 },
+    { "id": "medium", "name": "Moyenne", "maxLevel": 100 },
+    { "id": "large", "name": "Grande", "maxLevel": 150 },
+    { "id": "huge", "name": "Énorme", "maxLevel": 190 }
+]
