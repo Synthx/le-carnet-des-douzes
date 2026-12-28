@@ -1,12 +1,37 @@
 lockfile_version: '4'
-apm_version: 1.0.0
+apm_version: 1.0.2
 manifest_targets:
     - claude
 dependencies:
+    - repo_url: _local/skills
+      name: skills
+      version: 0.0.0
+      package_type: skill_bundle
+      deployed_files:
+          - .claude/skills/karpathy-guidelines
+          - .claude/skills/karpathy-guidelines/SKILL.md
+          - .claude/skills/pr-no-comments
+          - .claude/skills/pr-no-comments/SKILL.md
+          - .claude/skills/pr-no-comments/comment-sicko.md
+          - .claude/skills/pr-organize-commits
+          - .claude/skills/pr-organize-commits/SKILL.md
+      deployed_file_hashes:
+          .claude/skills/karpathy-guidelines/SKILL.md: sha256:411a89d191650d21f5484db0bc9a380bb890a71b3473ba17625dea7d03e8023e
+          .claude/skills/pr-no-comments/SKILL.md: sha256:0ea8e02f6e31823897dca33ee334846dd0b4f14206b010aea5e29ce33726d78a
+          .claude/skills/pr-no-comments/comment-sicko.md: sha256:068c8b411588955553c5ab5c90d0810e9490c75aff7f037a0f4626919d5154c0
+          .claude/skills/pr-organize-commits/SKILL.md: sha256:30e4983ee27a3eabdbbd9cfc4b58a31774e096e059129edcdf0d7f2ecafcc328
+      source: local
+      local_path: ./skills
+      content_hash: sha256:ed2ecb248e2cf140149e0d419bc40b0352873997ccdd922b613a0e0136e765c8
+      skill_paths:
+          karpathy-guidelines: karpathy-guidelines
+          pr-no-comments: pr-no-comments
+          pr-organize-commits: pr-organize-commits
     - repo_url: mattpocock/skills
       name: mattpocock-skills
       host: github.com
       resolved_commit: a4351dd7ce7ab86cc94a183efb05abaccbae2470
+      resolved_ref: a4351dd7ce7ab86cc94a183efb05abaccbae2470
       version: 1.3.2
       package_type: marketplace_plugin
       deployed_files:
@@ -376,6 +401,24 @@ deployments:
       content_hash: sha256:8970a8596ade0c28ab427f41a4ea242d6bdf6186c59ebf55e1238dbecaab79dc
     - kind: project-relative
       target: claude
+      value: .claude/skills/karpathy-guidelines
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: null
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/karpathy-guidelines/SKILL.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:411a89d191650d21f5484db0bc9a380bb890a71b3473ba17625dea7d03e8023e
+    - kind: project-relative
+      target: claude
       value: .claude/skills/pr
       runtime: null
       scope: project
@@ -383,6 +426,51 @@ deployments:
           - mattpocock/skills
       active_owner: mattpocock/skills
       content_hash: null
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/pr-no-comments
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: null
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/pr-no-comments/SKILL.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:0ea8e02f6e31823897dca33ee334846dd0b4f14206b010aea5e29ce33726d78a
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/pr-no-comments/comment-sicko.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:068c8b411588955553c5ab5c90d0810e9490c75aff7f037a0f4626919d5154c0
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/pr-organize-commits
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: null
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/pr-organize-commits/SKILL.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:30e4983ee27a3eabdbbd9cfc4b58a31774e096e059129edcdf0d7f2ecafcc328
     - kind: project-relative
       target: claude
       value: .claude/skills/pr/CREDITS.md
