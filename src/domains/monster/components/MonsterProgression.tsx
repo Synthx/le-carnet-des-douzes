@@ -18,6 +18,12 @@ const MonsterProgression: FC<Props> = ({ allMonsters }) => {
             <ProgressBar label="Monstres capturés" value={countCaptured(allMonsters)} maxValue={allMonsters.length} />
             <div className={styles.counters}>
                 <ProgressCounter
+                    icon="quest"
+                    label="Total"
+                    value={countCaptured(allMonsters)}
+                    maxValue={allMonsters.length}
+                />
+                <ProgressCounter
                     icon="monster"
                     label="Archimonstres"
                     value={countCaptured(archmonsters)}
