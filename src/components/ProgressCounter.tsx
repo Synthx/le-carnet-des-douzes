@@ -1,16 +1,19 @@
-import { type FC, type PropsWithChildren } from 'react';
+import type { FC } from 'react';
+import Icon from './Icon.tsx';
 import styles from './ProgressCounter.module.scss';
+import type { IconName } from '@/types/icon.ts';
 
-type Props = PropsWithChildren<{
+type Props = {
+    icon?: IconName;
     label: string;
     value: number;
     maxValue: number;
-}>;
+};
 
-const ProgressCounter: FC<Props> = ({ label, value, maxValue, children }) => {
+const ProgressCounter: FC<Props> = ({ icon, label, value, maxValue }) => {
     return (
         <div className={styles.container}>
-            {children}
+            {icon && <Icon name={icon} size="l" />}
             <div className={styles.counter}>
                 <p className={styles.label}>{label}</p>
                 <p className={styles.value}>
