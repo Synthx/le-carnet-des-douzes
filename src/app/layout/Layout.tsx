@@ -12,7 +12,7 @@ type Props = {
 
 const Layout: FC<Props> = ({ sync }) => {
     const [isLoading, setIsLoading] = useState(true);
-    const { notifyError, dismiss } = useNotification();
+    const { push, dismiss } = useNotification();
 
     const startSync = useEffectEvent((signal: AbortSignal) => sync(signal));
 
@@ -22,7 +22,11 @@ const Layout: FC<Props> = ({ sync }) => {
         const failures = results.filter((result) => !result.ok);
         failures.forEach(({ error }) => console.error(error));
         if (failures.length > 0) {
-            notifyError('sync', 'Les données n’ont pas pu être mises à jour. Recharge la page pour réessayer.');
+            push({
+                key: 'sync',
+                type: 'error',
+                message: 'Les données n’ont pas pu être mises à jour. Recharge la page pour réessayer.',
+            });
         } else {
             dismiss('sync');
         }

@@ -15,7 +15,7 @@ type Props = {
 };
 
 const MonsterGrid: FC<Props> = ({ monsters }) => {
-    const { notifyError, dismiss } = useNotification();
+    const { push, dismiss } = useNotification();
 
     const saveCaptured = async ({ id, name }: Monster, captured: boolean) => {
         const failureKey = `capture-${id}`;
@@ -24,7 +24,11 @@ const MonsterGrid: FC<Props> = ({ monsters }) => {
         const result = await monsterService.setCaptured(id, captured);
         if (!result.ok) {
             console.error(result.error);
-            notifyError(failureKey, `La modification de ${name} n’a pas pu être enregistrée. Réessaie.`);
+            push({
+                key: failureKey,
+                type: 'error',
+                message: `La modification de ${name} n’a pas pu être enregistrée. Réessaie.`,
+            });
         }
     };
 

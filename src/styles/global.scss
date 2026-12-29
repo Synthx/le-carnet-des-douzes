@@ -20,3 +20,16 @@ body {
     line-height: 1.4;
     scroll-padding-top: calc(var(--header-height) + var(--space-m));
 }
+
+.notifications {
+    position: fixed;
+    right: var(--space-2xl);
+    bottom: var(--space-2xl);
+    z-index: var(--layer-notification);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    width: 400px;
+    max-height: 50vh;
+    overflow-y: auto;
+}

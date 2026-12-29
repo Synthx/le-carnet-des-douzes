@@ -1,25 +1,26 @@
-.notifications {
-    position: fixed;
-    right: var(--space-2xl);
-    bottom: var(--space-2xl);
-    z-index: var(--layer-notification);
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-xs);
-    width: 400px;
-    max-height: 50vh;
-    overflow-y: auto;
-}
-
 .toast {
     display: flex;
     flex-shrink: 0;
     align-items: center;
     gap: var(--space-s);
     padding: var(--space-xs) var(--space-xs) var(--space-xs) var(--space-l);
-    border: 1px solid var(--color-fg-brand);
+    border: 1px solid var(--toast-color);
     border-radius: var(--radius-m);
     background: var(--color-bg-base);
+
+    &[data-type='success'] {
+        --toast-color: var(--color-fg-success);
+    }
+
+    &[data-type='error'] {
+        --toast-color: var(--color-fg-error);
+    }
+}
+
+.label {
+    display: block;
+    color: var(--toast-color);
+    font-weight: var(--font-weight-semibold);
 }
 
 .message {
@@ -33,7 +34,7 @@
     border: none;
     border-radius: var(--radius-s);
     background: none;
-    color: var(--color-fg-brand);
+    color: var(--color-fg-neutral);
     font-weight: var(--font-weight-semibold);
 
     &:hover {
