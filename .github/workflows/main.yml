@@ -19,4 +19,12 @@ jobs:
                   cache: npm
             - run: npm ci
             - run: npm run lint
+            - run: npm test
             - run: npm run build
+    docker:
+        name: Docker image
+        runs-on: ubuntu-latest
+        timeout-minutes: 5
+        steps:
+            - uses: actions/checkout@v7
+            - run: docker build -t dofus .

@@ -6,6 +6,9 @@ export default defineConfig({
     devtools: {
         apply: 'serve',
     },
+    html: {
+        cspNonce: 'CSP_NONCE',
+    },
     plugins: [react(), babel({ presets: [reactCompilerPreset()] })],
     resolve: {
         tsconfigPaths: true,
