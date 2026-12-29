@@ -1,6 +1,6 @@
 # Glossary
 
-Vocabulary used in the app, the code and the docs. The French column gives the term to show in the interface, as used in the mockups and on Duffus. Behavior is specified in [PRODUCT.md](PRODUCT.md); if the two disagree, `PRODUCT.md` wins.
+Vocabulary used in the app, the code and the docs. The French column gives the term to show in the interface, as used in the app and on Duffus. Behavior is specified in [PRODUCT.md](PRODUCT.md); if the two disagree, `PRODUCT.md` wins.
 
 The monster, soul stone and capture names are in `src/domains/monster/`. Zones have data in `public/data/zones.json` but no type in code yet. Wanted notices, quests and dungeons are not in code yet, because their data is missing.
 
@@ -14,7 +14,7 @@ The monster, soul stone and capture names are in `src/domains/monster/`. Zones h
 | Dofus Ocre | Dofus Ocre | – | Dofus whose quest requires capturing the archmonsters and 51 bosses |
 | Step | Étape | `step` | Stage of the Dofus Ocre quest a monster belongs to: 17 to 19 for bosses, 20 to 34 for archmonsters |
 | Level range | Niveau | `minLevel`, `maxLevel` | Lowest and highest level of a monster. They are equal for bosses |
-| Soul stone | Pierre d'âme | `SoulStone`, `SoulStoneSize`, `soulStone` | Item used to capture a monster; its size limits the monster's level |
+| Soul stone | Pierre d'âme | `SoulStone`, `SoulStoneSize`, `findSmallestSoulStoneFor` | Item used to capture a monster; its size limits the monster's level |
 | Zone | Zone | `zoneIds` | Place where objectives are found. A monster can be in several |
 | Wanted notice | Avis de recherche | – | Objective: a wanted monster to defeat |
 | Quest | Quête | – | Objective: a quest to complete |
@@ -42,8 +42,7 @@ A monster needs the smallest stone whose maximum level is at least its `maxLevel
 | Completed objective | Objectif fait | – | Objective the player has done |
 | Prerequisite | Prérequis | – | Objective to complete before another one |
 | Blocked quest | Quête bloquée | derived | Quest with at least one uncompleted prerequisite |
-| Tracked monster | – | `TrackedMonster` | Archmonster or boss saved in the player's database: game data plus `captured` |
-| Captured | Capturé | `captured` | The player has captured this monster |
+| Captured | Capturé | `captured` | The player has captured this monster. Saved on `Monster`, `false` by default |
 | Missing | Manquant | `!captured` | Not captured yet |
 | Ocre progress | Progression Ocre | derived | Captured monsters, bosses included, divided by the catalogue total |
 | Stones needed | Pierres à prévoir | derived | One soul stone per uncaptured monster, grouped by size |
