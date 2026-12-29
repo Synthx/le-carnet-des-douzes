@@ -10,6 +10,14 @@ dependencies:
       deployed_files:
           - .claude/skills/karpathy-guidelines
           - .claude/skills/karpathy-guidelines/SKILL.md
+          - .claude/skills/perfect-docs
+          - .claude/skills/perfect-docs/SKILL.md
+          - .claude/skills/perfect-docs/examples.md
+          - .claude/skills/perfect-docs/guides.md
+          - .claude/skills/perfect-docs/learn.md
+          - .claude/skills/perfect-docs/links.md
+          - .claude/skills/perfect-docs/reference.md
+          - .claude/skills/perfect-docs/style.md
           - .claude/skills/pr-no-comments
           - .claude/skills/pr-no-comments/SKILL.md
           - .claude/skills/pr-no-comments/comment-sicko.md
@@ -17,14 +25,22 @@ dependencies:
           - .claude/skills/pr-organize-commits/SKILL.md
       deployed_file_hashes:
           .claude/skills/karpathy-guidelines/SKILL.md: sha256:411a89d191650d21f5484db0bc9a380bb890a71b3473ba17625dea7d03e8023e
+          .claude/skills/perfect-docs/SKILL.md: sha256:77d954d095ec75db277ed4e5e90e619ec5951c4be85ab2acb063dc0406a8f2e2
+          .claude/skills/perfect-docs/examples.md: sha256:97da1794bd3fec31850570c818d5500849f2597ca2ca1aa61d811176b09d2e68
+          .claude/skills/perfect-docs/guides.md: sha256:e54d633cd0ff3121b221390e6000cd77f1d80eb315756a9c090cb55189ccc58c
+          .claude/skills/perfect-docs/learn.md: sha256:608a30158ee2fc69342f02939f277eec9cce53f6e4faf9e1dc72e06be76050c7
+          .claude/skills/perfect-docs/links.md: sha256:8832881e1bb4819351c9da37ba530c68a9b9f83649b5982cc1ac664a0bd6ea5f
+          .claude/skills/perfect-docs/reference.md: sha256:4b9521bc1ba3d82b004b6949eb1d95ce889c3044a50a8e8b74f93db2efae20ee
+          .claude/skills/perfect-docs/style.md: sha256:097f7f6b31f9593465f97ee313f9e602846a2e76f35db790b981c4d117fae472
           .claude/skills/pr-no-comments/SKILL.md: sha256:0ea8e02f6e31823897dca33ee334846dd0b4f14206b010aea5e29ce33726d78a
           .claude/skills/pr-no-comments/comment-sicko.md: sha256:068c8b411588955553c5ab5c90d0810e9490c75aff7f037a0f4626919d5154c0
           .claude/skills/pr-organize-commits/SKILL.md: sha256:30e4983ee27a3eabdbbd9cfc4b58a31774e096e059129edcdf0d7f2ecafcc328
       source: local
       local_path: ./skills
-      content_hash: sha256:ed2ecb248e2cf140149e0d419bc40b0352873997ccdd922b613a0e0136e765c8
+      content_hash: sha256:27a3671b50e06b2a6516a40178d7d548803081cc4589b986f8961e13ce642efa
       skill_paths:
           karpathy-guidelines: karpathy-guidelines
+          perfect-docs: perfect-docs
           pr-no-comments: pr-no-comments
           pr-organize-commits: pr-organize-commits
     - repo_url: mattpocock/skills
@@ -417,6 +433,78 @@ deployments:
           - ./skills
       active_owner: ./skills
       content_hash: sha256:411a89d191650d21f5484db0bc9a380bb890a71b3473ba17625dea7d03e8023e
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/perfect-docs
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: null
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/perfect-docs/SKILL.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:77d954d095ec75db277ed4e5e90e619ec5951c4be85ab2acb063dc0406a8f2e2
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/perfect-docs/examples.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:97da1794bd3fec31850570c818d5500849f2597ca2ca1aa61d811176b09d2e68
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/perfect-docs/guides.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:e54d633cd0ff3121b221390e6000cd77f1d80eb315756a9c090cb55189ccc58c
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/perfect-docs/learn.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:608a30158ee2fc69342f02939f277eec9cce53f6e4faf9e1dc72e06be76050c7
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/perfect-docs/links.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:8832881e1bb4819351c9da37ba530c68a9b9f83649b5982cc1ac664a0bd6ea5f
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/perfect-docs/reference.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:4b9521bc1ba3d82b004b6949eb1d95ce889c3044a50a8e8b74f93db2efae20ee
+    - kind: project-relative
+      target: claude
+      value: .claude/skills/perfect-docs/style.md
+      runtime: null
+      scope: project
+      owners:
+          - ./skills
+      active_owner: ./skills
+      content_hash: sha256:097f7f6b31f9593465f97ee313f9e602846a2e76f35db790b981c4d117fae472
     - kind: project-relative
       target: claude
       value: .claude/skills/pr
