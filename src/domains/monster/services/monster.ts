@@ -4,13 +4,13 @@ import { findAllData, insertMissingData, loadData } from '@/functions/data.ts';
 import { attemptAsync } from '@/functions/result.ts';
 import { database } from '@/services/database.ts';
 import type { Result } from '@/types/result.ts';
-import { type Monster, monsterSchema, trackedMonsterSchema } from '@/domains/monster/types/monster.ts';
+import { type Monster, monsterSchema } from '@/domains/monster/types/monster.ts';
 
 export const monsterCollection = createCollection(
     indexedDBCollectionOptions({
         db: database,
         name: 'monsters',
-        schema: trackedMonsterSchema,
+        schema: monsterSchema,
         getKey: (monster) => monster.id,
     }),
 );

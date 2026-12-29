@@ -8,7 +8,7 @@
         display: block;
         height: 16px;
         position: relative;
-        border-radius: var(--radius-xl);
+        border-radius: var(--radius-pill);
         background-color: var(--color-bg-alternate);
         overflow: hidden;
         flex: 1;
@@ -43,9 +43,9 @@
         background-color: var(--color-bg-alternate);
         color: var(--color-fg-brand);
         white-space: nowrap;
-        border-radius: var(--radius-xl);
+        border-radius: var(--radius-pill);
         padding: 6px 12px;
-        font-size: 14px;
+        font-size: var(--font-size-xs);
         font-weight: var(--font-weight-bold);
     }
 }

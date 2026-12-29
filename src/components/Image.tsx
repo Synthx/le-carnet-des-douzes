@@ -9,7 +9,7 @@ type Props = {
     className?: string;
 };
 
-export const Image: FC<Props> = ({ src, alt, size, className }) => {
+const Image: FC<Props> = ({ src, alt, size, className }) => {
     return (
         <div className={styles.thumbnail}>
             <img
@@ -24,3 +24,5 @@ export const Image: FC<Props> = ({ src, alt, size, className }) => {
         </div>
     );
 };
+
+export default Image;

@@ -1,7 +1,7 @@
 import type { FC } from 'react';
 import styles from './Loader.module.scss';
 
-export const Loader: FC = () => {
+const Loader: FC = () => {
     return (
         <div role="status" className={styles.loader}>
             <span aria-hidden="true" className={styles.spinner} />
@@ -9,3 +9,5 @@ export const Loader: FC = () => {
         </div>
     );
 };
+
+export default Loader;

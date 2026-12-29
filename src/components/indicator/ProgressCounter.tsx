@@ -1,5 +1,5 @@
 import type { FC } from 'react';
-import Icon from './Icon.tsx';
+import Icon from '../Icon.tsx';
 import styles from './ProgressCounter.module.scss';
 import type { IconName } from '@/types/icon.ts';
 

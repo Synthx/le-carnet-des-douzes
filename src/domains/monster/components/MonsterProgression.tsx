@@ -1,14 +1,14 @@
 import type { FC } from 'react';
-import ProgressBar from '@/components/ProgressBar.tsx';
-import ProgressCounter from '@/components/ProgressCounter.tsx';
-import type { TrackedMonster } from '@/domains/monster/types/monster.ts';
+import ProgressBar from '@/components/indicator/ProgressBar.tsx';
+import ProgressCounter from '@/components/indicator/ProgressCounter.tsx';
+import type { Monster } from '@/domains/monster/types/monster.ts';
 import styles from './MonsterProgression.module.scss';
 
 type Props = {
-    allMonsters: TrackedMonster[];
+    allMonsters: Monster[];
 };
 
-const countCaptured = (monsters: TrackedMonster[]) => monsters.filter(({ captured }) => captured).length;
+const countCaptured = (monsters: Monster[]) => monsters.filter(({ captured }) => captured).length;
 
 const MonsterProgression: FC<Props> = ({ allMonsters }) => {
     const { archmonster: archmonsters = [], boss: bosses = [] } = Object.groupBy(allMonsters, ({ type }) => type);

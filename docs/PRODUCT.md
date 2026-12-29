@@ -13,25 +13,18 @@ Paths are relative to `docs/`.
 | Path | Role |
 |---|---|
 | `PRODUCT.md` | This specification |
-| `references/maquettes/zones.html` | Desktop home screen, view by zone |
-| `references/maquettes/archimonstres.html` | Monster album, desktop (shows archmonsters only) |
 | `briefs/archmonsters.md` | Confirmed brief for the Monsters screen |
 | `GLOSSARY.md` | Vocabulary, with French equivalents and names in code |
-| `references/maquettes/ce-soir.html` | Dropped screen, not to be carried over |
-| `references/maquettes/runtime.js` | Small engine that renders the mockups, not to be reused in the app |
-| `references/maquettes/polices/` | Barlow font and its licence |
-| `references/captures/*.png` | Reference images of the screens |
-| `references/donnees/archimonstres.exemple.json` | 12 sample archmonsters, in the original French format (replaced by `public/data/`) |
 
-To view a mockup, open the `.html` file in a browser. Everything works offline, font included.
+The original HTML mockups, their screenshots and their sample data (`references/`) are not in the repository. Where this document or a brief mentions "the mockup", it means those files.
 
-**The mockups are authoritative for appearance. This document is authoritative for behavior.** In the mockups, each screen keeps its own data and everything is lost on reload: that is the first thing to fix in the app.
+**The existing components and the tokens in `src/styles/tokens/` are authoritative for appearance. This document is authoritative for behavior.**
 
-Mockup elements not to carry over: the "Perso" selector, the Vulkania banner, the "Ce soir" link and the `ce-soir.html` screen, and on the album screen the "Archimonstres" title (now "Monstres"), the − / + counter, the "Doublons" filter, the "Rechercher" / "Échanger" button and "repère tes doublons" in the subtitle.
+Mockup elements not to carry over: the "Perso" selector, the Vulkania banner, the "Ce soir" link and screen, and on the album screen the "Archimonstres" title (now "Monstres"), the − / + counter, the "Doublons" filter, the "Rechercher" / "Échanger" button and "repère tes doublons" in the subtitle.
 
 ### Language
 
-The interface is in French (`fr` locale), addressing the player as "tu": reuse the labels from the mockups and the French terms from the glossary. Sort names and format numbers and dates with the `fr` locale. The code, the routes and the documentation are in English.
+The interface is in French (`fr` locale), addressing the player as "tu": use the labels of section 6 and the French terms from the glossary. Sort names and format numbers and dates with the `fr` locale. The code, the routes and the documentation are in English.
 
 ## 2. Scope
 
@@ -49,20 +42,21 @@ The interface is in French (`fr` locale), addressing the player as "tu": reuse t
 
 | Need | Choice | Reason |
 |---|---|---|
-| Interface | React, TypeScript, Vite | The mockups split easily into components |
+| Interface | React, TypeScript, Vite | The screens split easily into components |
 | Navigation | React Router | Two screens, one address each |
 | State and storage | TanStack DB, with its IndexedDB collections | No server or account, screens update automatically |
 | Model | Zod | Schemas, types, validation of data and imports |
 | Installation | PWA | Installable on desktop, usable offline |
-| Tests | Playwright | Full flows |
+| Tests | Vitest | Unit tests of the calculation rules |
+| Hosting | Docker image, nginx | Static files only, no server code |
 
-React, TypeScript, Vite, TanStack DB, Zod and React Router are installed. The PWA setup and Playwright are not yet.
+React, TypeScript, Vite, TanStack DB, Zod, React Router and Vitest are installed, and the Docker image is in place. The PWA setup is not yet.
 
 ## 4. Data model
 
 The **catalogue** is game data; the **progression** is player data. A game update must never erase a progression.
 
-These types exist, derived from Zod schemas: `Monster` and `TrackedMonster` in `src/domains/monster/types/monster.ts`, `SoulStone` in `src/domains/monster/types/soul-stone.ts`. `Zone` and `Preferences` are still to be written. Wanted notices, quests and dungeons have no type yet: model them once their data is found (section 9).
+These types exist, derived from Zod schemas: `Monster` in `src/domains/monster/types/monster.ts`, `SoulStone` in `src/domains/monster/types/soul-stone.ts`. `Zone` and `Preferences` are still to be written. Wanted notices, quests and dungeons have no type yet: model them once their data is found (section 9).
 
 ```ts
 // Catalogue
@@ -81,17 +75,15 @@ type Monster = {
   step: number;
   minLevel: number;
   maxLevel: number;
-  soulStone: SoulStoneSize;  // based on maxLevel, see section 5
   zoneIds: string[];
+  captured: boolean;  // progression, false by default, absent from the catalogue file
 };
 
 // Progression
-type TrackedMonster = Monster & { captured: boolean };
-
 type Preferences = { activeZoneId?: string };
 ```
 
-Unique key: `id` for monsters and soul stones.
+Unique key: `id` for monsters and soul stones. Entries in `monsters.json` also have a `soulStone` size, which the app ignores: the stone is derived from `maxLevel` (section 5, rule 7).
 
 `public/data/` is the source of the game data. At startup, the archmonsters and bosses missing from the local database are added to it, where `captured` is saved with them. Monsters already saved are never changed or deleted: a catalogue update only adds new ones. Soul stones are added the same way, in their own collection, and hold no player data.
 
@@ -138,71 +130,49 @@ To be written as pure functions, before the UI that uses them.
 
 Font: **Figtree** (400, 500, 600, 700), loaded from Google Fonts in `index.html`.
 
-```css
-:root {
-  --color-bg-alternate: #f2f2f8;
-  --color-bg-base: #ffffff;
-  --color-bg-brand: #040037;
-  --color-fg-brand: #040037;
-  --color-fg-inverse: #ffffff;
-  --color-fg-neutral: #33323d;
-  --color-fg-subtle: #757388;
+The palette is dark, with a green brand accent. Token values live in `src/styles/tokens/`, one file per category:
 
-  --space-2xs: 4px;
-  --space-xs: 8px;
-  --space-s: 12px;
-  --space-m: 16px;
-  --space-l: 20px;
-  --space-xl: 24px;
-  --space-2xl: 32px;
-  --space-3xl: 40px;
-
-  --font-size-xs: 14px;
-  --font-size-s: 15px;
-  --font-size-m: 16px;
-  --font-size-l: 17px;
-  --font-size-xl: 20px;
-  --font-size-2xl: 22px;
-  --font-size-3xl: 26px;
-  --font-size-4xl: 40px;
-
-  --font-weight-regular: 400;
-  --font-weight-medium: 500;
-  --font-weight-semibold: 600;
-  --font-weight-bold: 700;
-
-  --radius-2xs: 2px;
-  --radius-xs: 6px;
-  --radius-s: 12px;
-  --radius-m: 14px;
-  --radius-l: 20px;
-  --radius-xl: 24px;
-}
-```
+| File | Tokens |
+|---|---|
+| `_color.scss` | `--color-bg-*`, `--color-fg-*` |
+| `_font.scss` | `--font-size-*`, `--font-weight-*` |
+| `_spacing.scss` | `--space-*` |
+| `_radius.scss` | `--radius-*` |
+| `_size.scss` | `--icon-size-*`, `--header-height` |
+| `_layer.scss` | `--layer-*` (stacking order) |
 
 - Margins, paddings and gaps use the `--space-*` tokens, text sizes the `--font-size-*` tokens (`m` is the body text). Round mockup values that are not on the scale to the nearest step, up when halfway.
-- Corners use the `--radius-*` tokens: `2xs` for thin bars, `xs` for the main progress bar, `s` for badges, `m` for rows and tiles, `l` for cards and panels, `xl` for pills and round buttons.
-- The brand color marks what is active or done. What is missing stays grey.
-- The stone of a captured monster takes the color of its size: green, orange, purple or blue.
+- Corners use the `--radius-*` tokens: `2xs` for thin bars, `s` for badges and the close button of toasts, `m` for rows, tiles and toasts, `l` for cards and panels, `xl` for navigation links and round buttons, `pill` for the main progress bar and its percentage.
+- The brand color marks what is active or done. What is missing stays neutral.
 - Clickable area of at least 44 px.
 - State is always written, never indicated by color alone.
 - Keyboard navigation is possible, with a visible outline.
 
 ## 8. Components
 
+Built:
+
 | Component | Used in |
 |---|---|
-| `Header` | All |
+| `Layout`, `LayoutHeader` | All |
+| `PageHeading` (title and subtitle) | All |
+| `Loader` | All |
+| `Toast` (notification) | All |
+| `Card` (pressable frame of the cards) | Monsters, then Zones |
+| `Image` (square, lazy-loaded image) | Monsters, then Zones |
+| `Icon` | Monsters, then Zones |
+| `ProgressBar`, `ProgressCounter` | Monsters, then Zones |
+| `MonsterProgression`, `MonsterGrid`, `MonsterCard` | Monsters |
+
+To build:
+
+| Component | Used in |
+|---|---|
 | `Pills` (filters, sorting) | All |
-| `ProgressBar` | All |
-| `StoneMedallion` | All |
-| `Card` (pressable frame of the cards) | All |
-| `Image` (square, lazy-loaded image) | All |
-| `MonsterCard` | Monsters |
+| `StonesNeeded` | Monsters |
 | `CaptureCard` | Zones |
 | `ObjectiveRow` | Zones |
 | `ZoneTile` | Zones |
-| `StonesNeeded` | Monsters |
 
 ## 9. Data to gather
 
@@ -237,7 +207,7 @@ State in the app that it is neither official nor affiliated with Ankama.
 
 ## 12. Getting started with a coding assistant
 
-> Read `docs/PRODUCT.md`, then open the `zones.html` and `archimonstres.html` mockups and their screenshots. Complete step 1 of section 10, then stop so I can approve it. Follow the appearance of the mockups, but do not reuse `runtime.js`. Do not invent any game data: use the files in `public/data/` and report what is missing.
+> Read `docs/PRODUCT.md`, `docs/GLOSSARY.md` and the brief of the screen to build. Complete the next unfinished step of section 10, then stop so I can approve it. Follow the appearance of the existing components. Do not invent any game data: use the files in `public/data/` and report what is missing.
 
 ---
 
@@ -275,7 +245,7 @@ Scope is in section 2, calculation rules in section 5, screens in section 6. Ter
 
 - Name: "Le Carnet des Douze".
 - Interface in French, addressing the player as "tu".
-- The mockups are the binding reference for appearance (section 1), with the tokens of section 7.
+- Appearance follows the existing components and the tokens of section 7.
 - The app states that it is neither official nor affiliated with Ankama.
 
 ## Evidence on Hand

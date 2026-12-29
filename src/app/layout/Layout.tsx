@@ -1,18 +1,18 @@
-import { type FC, useEffect, useEffectEvent, useState } from 'react';
+import { type FC, Suspense, useEffect, useEffectEvent, useState } from 'react';
 import { Outlet } from 'react-router';
 import { useNotification } from '@/contexts/notification.ts';
 import type { Result } from '@/types/result.ts';
-import { Header } from './Header.tsx';
+import LayoutHeader from './LayoutHeader.tsx';
 import styles from './Layout.module.scss';
-import { Loader } from './Loader.tsx';
+import Loader from '../../components/indicator/Loader.tsx';
 
 type Props = {
     sync: (signal: AbortSignal) => Promise<Result<void, Error>[]>;
 };
 
-export const Layout: FC<Props> = ({ sync }) => {
+const Layout: FC<Props> = ({ sync }) => {
     const [isLoading, setIsLoading] = useState(true);
-    const { notifyError, dismiss } = useNotification();
+    const { push, dismiss } = useNotification();
 
     const startSync = useEffectEvent((signal: AbortSignal) => sync(signal));
 
@@ -22,7 +22,11 @@ export const Layout: FC<Props> = ({ sync }) => {
         const failures = results.filter((result) => !result.ok);
         failures.forEach(({ error }) => console.error(error));
         if (failures.length > 0) {
-            notifyError('sync', 'Les données n’ont pas pu être mises à jour. Recharge la page pour réessayer.');
+            push({
+                key: 'sync',
+                type: 'error',
+                message: 'Les données n’ont pas pu être mises à jour. Recharge la page pour réessayer.',
+            });
         } else {
             dismiss('sync');
         }
@@ -43,10 +47,20 @@ export const Layout: FC<Props> = ({ sync }) => {
     return (
         <div className={styles.layout}>
             <div className={styles.top}>
-                <Header />
+                <LayoutHeader />
             </div>
-            <main className={styles.main}>{isLoading ? <Loader /> : <Outlet />}</main>
+            <main className={styles.main}>
+                {isLoading ? (
+                    <Loader />
+                ) : (
+                    <Suspense fallback={<Loader />}>
+                        <Outlet />
+                    </Suspense>
+                )}
+            </main>
             <footer className={styles.footer}>Application non officielle, non affiliée à Ankama.</footer>
         </div>
     );
 };
+
+export default Layout;

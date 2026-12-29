@@ -10,7 +10,7 @@
         gap: 2px;
 
         .label {
-            font-size: 11px;
+            font-size: 0.6875rem;
             font-weight: var(--font-weight-semibold);
             text-transform: uppercase;
             color: var(--color-fg-subtle);
@@ -18,7 +18,7 @@
         }
 
         .value {
-            font-size: 14px;
+            font-size: var(--font-size-xs);
             color: var(--color-fg-neutral);
             font-variant-numeric: tabular-nums;
             white-space: nowrap;

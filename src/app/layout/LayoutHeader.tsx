@@ -1,8 +1,8 @@
 import type { FC } from 'react';
 import { NavLink } from 'react-router';
-import styles from './Header.module.scss';
+import styles from './LayoutHeader.module.scss';
 
-export const Header: FC = () => {
+const LayoutHeader: FC = () => {
     return (
         <header className={styles.header}>
             <div className={styles.brand}>
@@ -19,3 +19,5 @@ export const Header: FC = () => {
         </header>
     );
 };
+
+export default LayoutHeader;

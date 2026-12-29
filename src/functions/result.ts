@@ -1,8 +1,9 @@
+import type { Optional } from '@/types/optional.ts';
 import type { Err, Ok, Result } from '@/types/result.ts';
 
 export function ok(): Ok<void>;
 export function ok<T>(value: T): Ok<T>;
-export function ok<T>(value?: T): Ok<T | undefined> {
+export function ok<T>(value?: T): Ok<Optional<T>> {
     return { ok: true, value };
 }
 
