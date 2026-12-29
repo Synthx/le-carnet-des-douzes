@@ -1,4 +1,4 @@
-import { type FC, useEffect, useEffectEvent, useState } from 'react';
+import { type FC, Suspense, useEffect, useEffectEvent, useState } from 'react';
 import { Outlet } from 'react-router';
 import { useNotification } from '@/contexts/notification.ts';
 import type { Result } from '@/types/result.ts';
@@ -45,7 +45,15 @@ const Layout: FC<Props> = ({ sync }) => {
             <div className={styles.top}>
                 <LayoutHeader />
             </div>
-            <main className={styles.main}>{isLoading ? <Loader /> : <Outlet />}</main>
+            <main className={styles.main}>
+                {isLoading ? (
+                    <Loader />
+                ) : (
+                    <Suspense fallback={<Loader />}>
+                        <Outlet />
+                    </Suspense>
+                )}
+            </main>
             <footer className={styles.footer}>Application non officielle, non affiliée à Ankama.</footer>
         </div>
     );
