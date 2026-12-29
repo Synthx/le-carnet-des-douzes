@@ -1,21 +1,23 @@
 import type { FC } from 'react';
 import { useNotification } from '@/contexts/notification.ts';
 import { monsterService } from '@/domains/monster/services/monster.ts';
-import type { TrackedMonster } from '@/domains/monster/types/monster.ts';
+import type { Monster } from '@/domains/monster/types/monster.ts';
+import type { SoulStone } from '@/domains/monster/types/soul-stone.ts';
+import type { Optional } from '@/types/optional.ts';
 import MonsterCard from './MonsterCard.tsx';
 import styles from './MonsterGrid.module.scss';
 
 type Props = {
     monsters: {
-        monster: TrackedMonster;
-        soulStoneName: string;
+        monster: Monster;
+        soulStone: Optional<SoulStone>;
     }[];
 };
 
 const MonsterGrid: FC<Props> = ({ monsters }) => {
     const { notifyError, dismiss } = useNotification();
 
-    const saveCaptured = async ({ id, name }: TrackedMonster, captured: boolean) => {
+    const saveCaptured = async ({ id, name }: Monster, captured: boolean) => {
         const failureKey = `capture-${id}`;
         dismiss(failureKey);
 
@@ -28,11 +30,11 @@ const MonsterGrid: FC<Props> = ({ monsters }) => {
 
     return (
         <ul className={styles.grid}>
-            {monsters.map(({ monster, soulStoneName }) => (
+            {monsters.map(({ monster, soulStone }) => (
                 <li key={monster.id} className={styles.item}>
                     <MonsterCard
                         monster={monster}
-                        soulStoneName={soulStoneName}
+                        soulStone={soulStone}
                         active={monster.captured}
                         onTap={() => void saveCaptured(monster, !monster.captured)}
                     />

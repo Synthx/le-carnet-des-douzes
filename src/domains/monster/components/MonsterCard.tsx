@@ -1,20 +1,23 @@
 import type { FC } from 'react';
 import Card from '@/components/layout/Card.tsx';
 import Image from '@/components/Image.tsx';
-import type { TrackedMonster } from '@/domains/monster/types/monster.ts';
+import type { Monster } from '@/domains/monster/types/monster.ts';
+import type { SoulStone } from '@/domains/monster/types/soul-stone.ts';
 import styles from './MonsterCard.module.scss';
 
 type Props = {
-    monster: TrackedMonster;
-    soulStoneName: string;
+    monster: Monster;
+    soulStone?: SoulStone;
     active: boolean;
     onTap: () => void;
 };
 
-const MonsterCard: FC<Props> = ({ monster, soulStoneName, active, onTap }) => {
+const MonsterCard: FC<Props> = ({ monster, soulStone, active, onTap }) => {
     const { id, type, name, step, minLevel, maxLevel } = monster;
     const level = minLevel === maxLevel ? `Niv. ${minLevel}` : `Niv. ${minLevel} à ${maxLevel}`;
-    const details = [...(type === 'boss' ? ['Gardien'] : []), level, soulStoneName].join(' · ');
+    const details = [...(type === 'boss' ? ['Gardien'] : []), level, ...(soulStone ? [soulStone.name] : [])].join(
+        ' · ',
+    );
 
     return (
         <Card active={active} onTap={onTap}>
