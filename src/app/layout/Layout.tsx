@@ -2,15 +2,15 @@ import { type FC, useEffect, useEffectEvent, useState } from 'react';
 import { Outlet } from 'react-router';
 import { useNotification } from '@/contexts/notification.ts';
 import type { Result } from '@/types/result.ts';
-import { Header } from './Header.tsx';
+import LayoutHeader from './LayoutHeader.tsx';
 import styles from './Layout.module.scss';
-import { Loader } from './Loader.tsx';
+import Loader from '../../components/indicator/Loader.tsx';
 
 type Props = {
     sync: (signal: AbortSignal) => Promise<Result<void, Error>[]>;
 };
 
-export const Layout: FC<Props> = ({ sync }) => {
+const Layout: FC<Props> = ({ sync }) => {
     const [isLoading, setIsLoading] = useState(true);
     const { notifyError, dismiss } = useNotification();
 
@@ -43,10 +43,12 @@ export const Layout: FC<Props> = ({ sync }) => {
     return (
         <div className={styles.layout}>
             <div className={styles.top}>
-                <Header />
+                <LayoutHeader />
             </div>
             <main className={styles.main}>{isLoading ? <Loader /> : <Outlet />}</main>
             <footer className={styles.footer}>Application non officielle, non affiliée à Ankama.</footer>
         </div>
     );
 };
+
+export default Layout;

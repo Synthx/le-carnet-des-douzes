@@ -8,7 +8,7 @@ type Props = PropsWithChildren<{
     onTap?: () => void;
 }>;
 
-export const Card: FC<Props> = ({ active, className, onTap, children }) => {
+const Card: FC<Props> = ({ active, className, onTap, children }) => {
     return (
         <button
             type="button"
@@ -21,3 +21,5 @@ export const Card: FC<Props> = ({ active, className, onTap, children }) => {
         </button>
     );
 };
+
+export default Card;

@@ -1,6 +1,6 @@
 import type { FC } from 'react';
-import ProgressBar from '@/components/ProgressBar.tsx';
-import ProgressCounter from '@/components/ProgressCounter.tsx';
+import ProgressBar from '@/components/indicator/ProgressBar.tsx';
+import ProgressCounter from '@/components/indicator/ProgressCounter.tsx';
 import type { TrackedMonster } from '@/domains/monster/types/monster.ts';
 import styles from './MonsterProgression.module.scss';
 

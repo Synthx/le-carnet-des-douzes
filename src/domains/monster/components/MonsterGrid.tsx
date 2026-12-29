@@ -2,7 +2,7 @@ import type { FC } from 'react';
 import { useNotification } from '@/contexts/notification.ts';
 import { monsterService } from '@/domains/monster/services/monster.ts';
 import type { TrackedMonster } from '@/domains/monster/types/monster.ts';
-import { MonsterCard } from './MonsterCard.tsx';
+import MonsterCard from './MonsterCard.tsx';
 import styles from './MonsterGrid.module.scss';
 
 type Props = {
@@ -12,7 +12,7 @@ type Props = {
     }[];
 };
 
-export const MonsterGrid: FC<Props> = ({ monsters }) => {
+const MonsterGrid: FC<Props> = ({ monsters }) => {
     const { notifyError, dismiss } = useNotification();
 
     const saveCaptured = async ({ id, name }: TrackedMonster, captured: boolean) => {
@@ -41,3 +41,5 @@ export const MonsterGrid: FC<Props> = ({ monsters }) => {
         </ul>
     );
 };
+
+export default MonsterGrid;

@@ -1,7 +1,7 @@
 import type { FC } from 'react';
-import { PageHeading } from '@/components/PageHeading.tsx';
+import PageHeading from '@/components/layout/PageHeading.tsx';
 
-export const ZonesPage: FC = () => {
+const ZonesPage: FC = () => {
     return (
         <>
             <title>Zones · Le Carnet des Douze</title>
@@ -9,3 +9,5 @@ export const ZonesPage: FC = () => {
         </>
     );
 };
+
+export default ZonesPage;

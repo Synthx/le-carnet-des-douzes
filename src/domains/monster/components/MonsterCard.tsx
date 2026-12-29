@@ -1,6 +1,6 @@
 import type { FC } from 'react';
-import { Card } from '@/components/Card.tsx';
-import { Image } from '@/components/Image.tsx';
+import Card from '@/components/layout/Card.tsx';
+import Image from '@/components/Image.tsx';
 import type { TrackedMonster } from '@/domains/monster/types/monster.ts';
 import styles from './MonsterCard.module.scss';
 
@@ -11,7 +11,7 @@ type Props = {
     onTap: () => void;
 };
 
-export const MonsterCard: FC<Props> = ({ monster, soulStoneName, active, onTap }) => {
+const MonsterCard: FC<Props> = ({ monster, soulStoneName, active, onTap }) => {
     const { id, type, name, step, minLevel, maxLevel } = monster;
     const level = minLevel === maxLevel ? `Niv. ${minLevel}` : `Niv. ${minLevel} à ${maxLevel}`;
     const details = [...(type === 'boss' ? ['Gardien'] : []), level, soulStoneName].join(' · ');
@@ -44,3 +44,5 @@ export const MonsterCard: FC<Props> = ({ monster, soulStoneName, active, onTap }
         </Card>
     );
 };
+
+export default MonsterCard;

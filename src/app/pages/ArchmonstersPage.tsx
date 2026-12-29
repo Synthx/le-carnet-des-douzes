@@ -1,13 +1,13 @@
 import { eq, useLiveQuery } from '@tanstack/react-db';
 import type { FC } from 'react';
-import { PageHeading } from '@/components/PageHeading.tsx';
-import { MonsterGrid } from '@/domains/monster/components/MonsterGrid.tsx';
+import PageHeading from '@/components/layout/PageHeading.tsx';
+import MonsterGrid from '@/domains/monster/components/MonsterGrid.tsx';
 import MonsterProgression from '@/domains/monster/components/MonsterProgression.tsx';
 import { monsterCollection } from '@/domains/monster/services/monster.ts';
 import { soulStoneCollection } from '@/domains/monster/services/soul-stone.ts';
 import styles from './ArchmonstersPage.module.scss';
 
-export const ArchmonstersPage: FC = () => {
+const ArchmonstersPage: FC = () => {
     const { data: monsters, isLoading } = useLiveQuery({
         query: (q) =>
             q
@@ -38,3 +38,5 @@ export const ArchmonstersPage: FC = () => {
         </>
     );
 };
+
+export default ArchmonstersPage;

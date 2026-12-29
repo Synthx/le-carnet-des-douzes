@@ -6,7 +6,7 @@ type Props = {
     subtitle: string;
 };
 
-export const PageHeading: FC<Props> = ({ title, subtitle }) => {
+const PageHeading: FC<Props> = ({ title, subtitle }) => {
     return (
         <>
             <h1 className={styles.title}>{title}</h1>
@@ -14,3 +14,5 @@ export const PageHeading: FC<Props> = ({ title, subtitle }) => {
         </>
     );
 };
+
+export default PageHeading;
