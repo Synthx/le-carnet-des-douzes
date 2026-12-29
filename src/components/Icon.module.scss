@@ -1,0 +1,36 @@
+.icon {
+    display: inline-block;
+    flex-shrink: 0;
+    background: no-repeat center / contain;
+
+    &[data-size='s'] {
+        width: var(--icon-size-s);
+        height: var(--icon-size-s);
+    }
+
+    &[data-size='m'] {
+        width: var(--icon-size-m);
+        height: var(--icon-size-m);
+    }
+
+    &[data-size='l'] {
+        width: var(--icon-size-l);
+        height: var(--icon-size-l);
+    }
+
+    &[data-icon='dungeon'] {
+        background-image: url(/images/icons/dungeon.webp);
+    }
+
+    &[data-icon='milice'] {
+        background-image: url(/images/icons/milice.webp);
+    }
+
+    &[data-icon='monster'] {
+        background-image: url(/images/icons/monster.webp);
+    }
+
+    &[data-icon='quest'] {
+        background-image: url(/images/icons/quest.webp);
+    }
+}
